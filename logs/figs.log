@@ -1,0 +1,117 @@
+
+=== fig1 ===
+    [Fig1] parse coverage 35021/35021 rows (raw) ; (class,replicate) key pairs with conflicting label = 0
+    [Fig1 keys] distinct camera|rig|pot keys raw=575, cropped=422 ; distinct camera fields raw=574 cropped=422 (one camera seen under two rig/pot combos yields two keys)
+wrote figs/fig1_pipeline.pdf (26 KB)
+wrote figs/fig1_pipeline.png (117 KB)
+
+=== fig2 ===
+    [Fig2 CI] raw/LR: mean +7.2 pts [3.8,11.0] mean-of-bounds [4.9,9.0] 5/5 seeds exclude 0
+    [Fig2 CI] raw/HGB: mean +55.1 pts [40.3,66.8] mean-of-bounds [51.3,57.5] 5/5 seeds exclude 0
+    [Fig2 CI] raw/RF: mean +75.7 pts [71.1,80.6] mean-of-bounds [72.6,78.0] 5/5 seeds exclude 0
+    [Fig2 CI] cropped/LR: mean +3.0 pts [0.8,5.8] mean-of-bounds [1.7,4.2] 5/5 seeds exclude 0
+    [Fig2 CI] cropped/HGB: mean +24.9 pts [17.1,29.2] mean-of-bounds [20.1,28.2] 5/5 seeds exclude 0
+    [Fig2 CI] cropped/RF: mean +35.2 pts [26.3,47.2] mean-of-bounds [29.6,38.2] 5/5 seeds exclude 0
+    [Fig2 bars] cropped/HGB image-plant = +30.4 pts
+    [Fig2 bars] cropped/LR image-plant = +3.9 pts
+    [Fig2 bars] cropped/RF image-plant = +39.9 pts
+    [Fig2 bars] raw/HGB image-plant = +60.8 pts
+    [Fig2 bars] raw/LR image-plant = +8.5 pts
+    [Fig2 bars] raw/RF image-plant = +78.2 pts
+wrote figs/fig2_grouping_conventions.pdf (27 KB)
+wrote figs/fig2_grouping_conventions.png (149 KB)
+
+=== fig3 ===
+    [Fig3 A] endpoint inflation (seed-mean over 3 seeds): raw/LR=+6.9pts, raw/RF=+92.5pts, cropped/LR=+2.4pts, cropped/RF=+89.5pts
+    [Fig3 B] LR_lowcap at full leak, d=[9]: [6.8] pts
+    [Fig3 B] RF_highcap at full leak, d=[9, 64, 256]: [88.2, 81.9, 71.2] pts
+    [Fig3 B] KNN_memorize at full leak, d=[9, 64]: [82.3, 87.1] pts
+    [Fig3 C] uncalibrated grid clean>=0.99 in 18/27 cells; by d: {9: 0.72, 64: 0.999, 256: 1.0}
+    [Fig3 align] raw/RF: measured +0.05+/-1.16 vs predicted band [-0.01,+0.12] over 6 cells, 6 within sd, calibrated=True
+    [Fig3 align] raw/LR: measured -0.53+/-1.42 vs predicted band [-0.01,+0.11] over 5 cells, 5 within sd, calibrated=True
+    [Fig3 align] raw/HGB: measured -0.21+/-1.53 vs predicted band [+nan,+nan] over 0 cells, 0 within sd, calibrated=False
+    [Fig3 align] cropped/RF: measured +2.06+/-1.66 vs predicted band [+0.24,+10.45] over 6 cells, 1 within sd, calibrated=True
+    [Fig3 align] cropped/LR: measured +1.43+/-1.60 vs predicted band [-0.27,+9.39] over 5 cells, 0 within sd, calibrated=False
+    [Fig3 align] cropped/HGB: measured +1.42+/-1.35 vs predicted band [+nan,+nan] over 0 cells, 0 within sd, calibrated=False
+wrote figs/fig3_measured_vs_simulated.pdf (25 KB)
+wrote figs/fig3_measured_vs_simulated.png (262 KB)
+
+=== fig4 ===
+    [Fig4 sim] fragment at q=1.00, d=9 tau=2: 844 keys for 422 plants, 145 straddling = 34.36% plants, 35.04% rows (identical over its 3 model cells: ['KNN_memorize', 'LR_lowcap', 'RF_highcap']); q=1 span over 17 cells: keys 843-844, plants 34.28-34.99%, rows 34.43-35.04%
+    [Fig4 merge] 211-422 keys, straddle 0.0%
+    [Fig4 real] fragmented 1/575 (raw), 0/483 (cropped); merged keys 0/483
+wrote figs/fig4_fragment_vs_merge.pdf (25 KB)
+wrote figs/fig4_fragment_vs_merge.png (278 KB)
+
+=== fig5 ===
+    [Fig5 census] raw:D1_exact_feature_vector=0% / raw:D2_dup_dataset_filename=0% / raw:D3_dup_filename_any_dataset=0% / raw:D4_dup_class_replicate_key=0% / cropped:D1_exact_feature_vector=100% / cropped:D2_dup_dataset_filename=0% / cropped:D3_dup_filename_any_dataset=100% / cropped:D4_dup_class_replicate_key=0%
+    [Fig5 exact-vs-dim] exact recall by d/mode: d=9/distinct:0.0%, d=9/copy:100.0%, d=64/distinct:0.0%, d=64/copy:100.0%
+    [Fig5 tol-vs-dim] tolerance recall by d: d=9:98.2%, d=64:42.7%
+    [Fig5 ner] tolerance eps grid 32 rows; max recall 100.0% at min precision (see tab5)
+wrote figs/fig5_detectors.pdf (26 KB)
+wrote figs/fig5_detectors.png (282 KB)
+
+=== fig6 ===
+    [Fig6] matched-grid cells=276 models=['LR_lowcap', 'RF_highcap', 'KNN_memorize']
+    [Fig6 C2] inflation at the real cropped rate 14.45% over 30 calibrated cells: KNN_memorize=9.17 pts, LR_lowcap=1.56 pts, RF_highcap=8.80 pts
+    [Fig6 C2 range] LR_lowcap: 0.24~8.04 over 13 cells
+    [Fig6 C2 range] RF_highcap: 6.22~10.45 over 8 cells
+    [Fig6 C2 range] KNN_memorize: 6.57~9.83 over 9 cells
+    [Fig6 sim-ratio] paired sim RF/LR over 6 SHARED grid cells (LR has 13 cells, RF has 8) : median 5.29x range 1.06-38.2x, 6/6 RF>LR, exact sign-flip p=2^-6=0.0156
+    [Fig6 d-direction] LR_lowcap median inflation by d: d=9:+1.3, d=64:+7.6, d=256:+7.1 ; monotone in d = False
+    [Fig6 d-direction] RF_highcap median inflation by d: d=9:+8.8, d=64:+10.1, d=256:+6.2 ; monotone in d = False
+    [Fig6 d-direction] KNN_memorize median inflation by d: d=9:+9.2, d=64:+8.1, d=256:+9.8 ; monotone in d = False
+    [Fig6 ratio] paired measured RF/LR ratio median 11.2x range 8.02-19.0x over 10 table-seed pairs
+wrote figs/fig6_capacity_dependence.pdf (31 KB)
+wrote figs/fig6_capacity_dependence.png (336 KB)
+
+=== fig7 ===
+    [Fig7 slope] LR cluster exponent -0.480
+    [Fig7 slope] RF cluster exponent -0.478
+    [Fig7 slope] KNN cluster exponent -0.493
+    [Fig7] cluster need [428, 630, 502] vs iid [91, 79, 71]
+    [Fig7 unit] per-model iid-vs-cluster requirement ratio: KNN=4.7x, LR=8.0x, RF=7.1x
+    [Fig7 real] raw: iid width 0.0140 (6539 frames) vs cluster 0.0309 (114 plants) = 2.21x
+    [Fig7 real] cropped: iid width 0.0164 (4547 frames) vs cluster 0.0416 (87 plants) = 2.54x
+    [Fig7 shortfall] cluster rows: raw: 114 plants present vs 630 needed = 5.5x, cropped: 87 plants present vs 630 needed = 7.2x
+wrote figs/fig7_coverage_precision.pdf (27 KB)
+wrote figs/fig7_coverage_precision.png (292 KB)
+
+=== fig8 ===
+    [Fig8] dropped 13 classes / 5308 rows; dataset-2 share 77.2% (17397/22542); ratio 12.1x
+    [Fig8 imbalance] the same 8 ecotypes carry 202-308 rows in dataset1 but 1694-2311 in dataset2 (1997 vs 15400 total)
+wrote figs/fig8_class_retention.pdf (28 KB)
+wrote figs/fig8_class_retention.png (204 KB)
+
+=== fig9 ===
+    [Fig9] cropped/RF/as_published: ident=25.34 rand=[60.82,78.21] below=0/200 p=0.00498
+    [Fig9] cropped/RF/class_matche: ident=25.34 rand=[60.75,79.30] below=0/200 p=0.00498
+    [Fig9] cropped/LR/as_published: ident=25.93 rand=[17.22,23.79] below=200/200 p=1.00000
+    [Fig9] cropped/LR/class_matche: ident=25.93 rand=[23.78,32.43] below=31/200 p=0.15920
+    [Fig9] n_repeats column = [200]
+wrote figs/fig9_identity_residue.pdf (20 KB)
+wrote figs/fig9_identity_residue.png (201 KB)
+
+=== fig10 ===
+    [Fig10 taxo] sub-kinds [('named', 3, 0, 114), ('camN', 6, 4, 139), ('numeric+label', 3, 3, 44), ('numeric', 36, 24, 614)] ; folder-forced units=3 (all named 'MultipleVids', 3 categories) straddle=0 ; case-shuffled units=45 straddle=31 ; distinct folder names=46 vs units=48
+    [Fig10 fan] cases per straddling folder [3, 4], total 119 cases in 31 folders
+    [Fig10] images=911 cases=168 folders=48 dups=0 straddle=64.6% (31) collision_rows=31
+wrote figs/fig10_chronoroot.pdf (22 KB)
+wrote figs/fig10_chronoroot.png (262 KB)
+
+=== tables ===
+wrote table tab1_datasets: 2x12
+wrote table tab2_conflicts: 1x6
+wrote table tab2b_conflict_rows: 25x10
+wrote table tab2c_shared_plants: 61x4
+    [Tab2] shared=1592 class_changed=0 rep_changed=1592 pot_changed=0 all_stable=0 conflict_rows=1592 distinct_plants=61
+wrote table tab3_split_coverage: 8x9
+wrote table tab4_inflation: 24x14
+wrote table tab5_detectors: 18x17
+wrote table tab5b_roc: 28x10
+wrote table tab5c_nn_recall: 32x9
+    [Tab5] census=18 roc=28 nn=32
+wrote table tab6_tost: 8x23
+wrote table tab6b_holm: 42x4
+
+DONE: 10 figures -> figs

@@ -1,0 +1,7 @@
+dataset_dir,level2,plant_dirs,pngs
+LTU-1_dataset,01_pot_img_samples,1,43
+LTU-1_dataset,02_GUI_output,1,69
+LTU-1_dataset,03_canopy_focused,1,43
+LTU-2_dataset,01_pot_img_samples,1,95
+LTU-2_dataset,02_GUI_output,1,285
+LTU-2_dataset,03_canopy_focused,1,95

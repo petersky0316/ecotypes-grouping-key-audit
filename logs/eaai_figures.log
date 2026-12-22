@@ -1,0 +1,165 @@
+
+=== fig1 ===
+    [Fig1] parse coverage 35021/35021 rows (raw) ; (class,replicate) key pairs with conflicting label = 0
+    [Fig1 keys] distinct camera|rig|pot keys raw=575, cropped=422 ; distinct camera fields raw=574 cropped=422 (one camera seen under two rig/pot combos yields two keys)
+wrote figs/fig1_pipeline.pdf (20 KB)
+wrote figs/fig1_pipeline.png (155 KB)
+
+=== fig2 ===
+    [Fig2 per-seed 95% CI] raw/LR/seed=0: +7.69 [+4.99,+9.49] pts
+    [Fig2 per-seed 95% CI] raw/LR/seed=1: +5.95 [+4.14,+7.22] pts
+    [Fig2 per-seed 95% CI] raw/LR/seed=2: +8.18 [+5.36,+10.22] pts
+    [Fig2 per-seed 95% CI] raw/LR/seed=3: +5.75 [+3.79,+7.65] pts
+    [Fig2 per-seed 95% CI] raw/LR/seed=4: +8.82 [+6.45,+10.97] pts
+    [Fig2 per-seed 95% CI] raw/HGB/seed=0: +60.22 [+56.29,+62.60] pts
+    [Fig2 per-seed 95% CI] raw/HGB/seed=1: +40.07 [+36.71,+42.92] pts
+    [Fig2 per-seed 95% CI] raw/HGB/seed=2: +65.06 [+58.33,+67.02] pts
+    [Fig2 per-seed 95% CI] raw/HGB/seed=3: +60.38 [+55.93,+63.08] pts
+    [Fig2 per-seed 95% CI] raw/HGB/seed=4: +59.15 [+56.18,+61.65] pts
+    [Fig2 per-seed 95% CI] raw/RF/seed=0: +74.48 [+71.73,+77.07] pts
+    [Fig2 per-seed 95% CI] raw/RF/seed=1: +72.79 [+70.46,+74.79] pts
+    [Fig2 per-seed 95% CI] raw/RF/seed=2: +78.91 [+74.36,+81.01] pts
+    [Fig2 per-seed 95% CI] raw/RF/seed=3: +78.21 [+74.66,+80.32] pts
+    [Fig2 per-seed 95% CI] raw/RF/seed=4: +74.13 [+71.52,+77.14] pts
+    [Fig2 per-seed 95% CI] cropped/LR/seed=0: +2.79 [+1.70,+3.77] pts
+    [Fig2 per-seed 95% CI] cropped/LR/seed=1: +2.92 [+1.27,+4.20] pts
+    [Fig2 per-seed 95% CI] cropped/LR/seed=2: +2.29 [+1.17,+3.37] pts
+    [Fig2 per-seed 95% CI] cropped/LR/seed=3: +3.92 [+2.61,+5.35] pts
+    [Fig2 per-seed 95% CI] cropped/LR/seed=4: +5.05 [+2.78,+7.50] pts
+    [Fig2 per-seed 95% CI] cropped/HGB/seed=0: +26.25 [+22.94,+28.81] pts
+    [Fig2 per-seed 95% CI] cropped/HGB/seed=1: +23.21 [+17.62,+26.75] pts
+    [Fig2 per-seed 95% CI] cropped/HGB/seed=2: +26.16 [+21.32,+29.34] pts
+    [Fig2 per-seed 95% CI] cropped/HGB/seed=3: +21.88 [+17.21,+24.64] pts
+    [Fig2 per-seed 95% CI] cropped/HGB/seed=4: +23.49 [+17.99,+26.47] pts
+    [Fig2 per-seed 95% CI] cropped/RF/seed=0: +26.01 [+22.16,+28.47] pts
+    [Fig2 per-seed 95% CI] cropped/RF/seed=1: +28.12 [+23.19,+31.28] pts
+    [Fig2 per-seed 95% CI] cropped/RF/seed=2: +40.52 [+34.83,+43.73] pts
+    [Fig2 per-seed 95% CI] cropped/RF/seed=3: +28.87 [+25.26,+31.53] pts
+    [Fig2 per-seed 95% CI] cropped/RF/seed=4: +33.26 [+26.53,+36.48] pts
+    [Fig2 CI] raw/LR: mean +7.3 pts [3.8,11.0] mean-of-bounds [4.9,9.1] 5/5 seeds exclude 0
+    [Fig2 CI] raw/HGB: mean +57.0 pts [36.7,67.0] mean-of-bounds [52.7,59.5] 5/5 seeds exclude 0
+    [Fig2 CI] raw/RF: mean +75.7 pts [70.5,81.0] mean-of-bounds [72.5,78.1] 5/5 seeds exclude 0
+    [Fig2 CI] cropped/LR: mean +3.4 pts [1.2,7.5] mean-of-bounds [1.9,4.8] 5/5 seeds exclude 0
+    [Fig2 CI] cropped/HGB: mean +24.2 pts [17.2,29.3] mean-of-bounds [19.4,27.2] 5/5 seeds exclude 0
+    [Fig2 CI] cropped/RF: mean +31.4 pts [22.2,43.7] mean-of-bounds [26.4,34.3] 5/5 seeds exclude 0
+    [Fig2 bars] cropped/HGB image-plant = +30.4 pts
+    [Fig2 bars] cropped/LR image-plant = +3.9 pts
+    [Fig2 bars] cropped/RF image-plant = +39.9 pts
+    [Fig2 bars] raw/HGB image-plant = +60.8 pts
+    [Fig2 bars] raw/LR image-plant = +8.5 pts
+    [Fig2 bars] raw/RF image-plant = +78.2 pts
+wrote figs/fig2_grouping_conventions.pdf (27 KB)
+wrote figs/fig2_grouping_conventions.png (136 KB)
+
+=== fig3 ===
+    [Fig3 stress endpoint] cropped/LR: +2.94 pts
+    [Fig3 stress endpoint] cropped/RF: +88.55 pts
+    [Fig3 stress endpoint] raw/LR: +5.80 pts
+    [Fig3 stress endpoint] raw/RF: +93.36 pts
+    [Fig3 ceiling] 18/27 clean cells ≥99%
+    [Fig3 comparison] cropped/LR: pooled−within +1.43 ± 1.60 SD; simulation range [-0.27, +9.39], cells=5, calibrated=False
+    [Fig3 comparison] cropped/RF: pooled−within +2.06 ± 1.66 SD; simulation range [+0.24, +10.45], cells=6, calibrated=True
+    [Fig3 comparison] raw/LR: pooled−within -0.53 ± 1.42 SD; simulation range [-0.01, +0.11], cells=5, calibrated=True
+    [Fig3 comparison] raw/RF: pooled−within +0.05 ± 1.16 SD; simulation range [-0.01, +0.12], cells=6, calibrated=True
+wrote figs/fig3_measured_vs_simulated.pdf (29 KB)
+wrote figs/fig3_measured_vs_simulated.png (243 KB)
+
+=== fig4 ===
+    [Fig4 structural] fragment, d=9, τ/σ=2, RF: 844 keys, 422 plants; any-fold exposure 82.31% plants / 82.95% rows; worst-fold 34.36% plants / 35.04% rows at q=1.0
+    [Fig4 structural] merge, d=9, τ/σ=2, RF: 211 keys, 422 plants; any-fold exposure 0.0% plants / 0.0% rows; worst-fold 0.0% plants / 0.0% rows at q=1.0
+    [Fig4 metric] fragment: range -0.72 to +66.47 pts; fixed τ/σ=2
+    [Fig4 metric] merge: range -1.92 to +1.86 pts; fixed τ/σ=2
+    [Fig4 real] fragmented raw 1/575, cropped 0/483; merged 0/483
+wrote figs/fig4_fragment_vs_merge.pdf (31 KB)
+wrote figs/fig4_fragment_vs_merge.png (314 KB)
+
+=== fig5 ===
+    [Fig5 census] cropped/NEW8split/D1_exact_feature_vector: recall=100.0%, false flags=0.0, GT=13.0
+    [Fig5 census] cropped/NEW8split/D2_dup_dataset_filename: recall=0.0%, false flags=0.0, GT=13.0
+    [Fig5 census] cropped/NEW8split/D3_dup_filename_any_dataset: recall=100.0%, false flags=0.0, GT=13.0
+    [Fig5 census] cropped/NEW8split/D4_dup_class_replicate_key: recall=0.0%, false flags=0.0, GT=13.0
+    [Fig5 synthetic] copy/d=9/τ/σ=1/dedup_exact_recall_pct: 100.0–100.0% (GT>0 only)
+    [Fig5 synthetic] copy/d=9/τ/σ=1/dedup_tolerance_recall_pct: 83.7–95.5% (GT>0 only)
+    [Fig5 synthetic] copy/d=64/τ/σ=1/dedup_exact_recall_pct: 100.0–100.0% (GT>0 only)
+    [Fig5 synthetic] copy/d=64/τ/σ=1/dedup_tolerance_recall_pct: 34.2–42.7% (GT>0 only)
+    [Fig5 synthetic] distinct/d=9/τ/σ=1/dedup_exact_recall_pct: 0.0–0.0% (GT>0 only)
+    [Fig5 synthetic] distinct/d=9/τ/σ=1/dedup_tolerance_recall_pct: 94.7–98.2% (GT>0 only)
+    [Fig5 synthetic] distinct/d=64/τ/σ=1/dedup_exact_recall_pct: 0.0–0.0% (GT>0 only)
+    [Fig5 synthetic] distinct/d=64/τ/σ=1/dedup_tolerance_recall_pct: 29.5–39.9% (GT>0 only)
+wrote figs/fig5_detectors.pdf (26 KB)
+wrote figs/fig5_detectors.png (206 KB)
+
+=== fig6 ===
+    [Fig6 curve] τ/σ=0.3/KNN_memorize/d=9: 6 unique leak fractions, full-leak Δ=+84.13 pts
+    [Fig6 curve] τ/σ=0.3/LR_lowcap/d=9: 6 unique leak fractions, full-leak Δ=+2.68 pts
+    [Fig6 curve] τ/σ=0.3/RF_highcap/d=9: 6 unique leak fractions, full-leak Δ=+87.59 pts
+    [Fig6 curve] τ/σ=1/KNN_memorize/d=9: 6 unique leak fractions, full-leak Δ=+82.26 pts
+    [Fig6 curve] τ/σ=1/KNN_memorize/d=64: 6 unique leak fractions, full-leak Δ=+87.07 pts
+    [Fig6 curve] τ/σ=1/LR_lowcap/d=9: 6 unique leak fractions, full-leak Δ=+6.83 pts
+    [Fig6 curve] τ/σ=1/RF_highcap/d=9: 6 unique leak fractions, full-leak Δ=+88.20 pts
+    [Fig6 curve] τ/σ=1/RF_highcap/d=64: 6 unique leak fractions, full-leak Δ=+81.92 pts
+    [Fig6 curve] τ/σ=1/RF_highcap/d=256: 6 unique leak fractions, full-leak Δ=+71.18 pts
+    [Fig6 curve] τ/σ=2/KNN_memorize/d=9: 6 unique leak fractions, full-leak Δ=+86.19 pts
+    [Fig6 curve] τ/σ=2/KNN_memorize/d=64: 6 unique leak fractions, full-leak Δ=+89.91 pts
+    [Fig6 curve] τ/σ=2/KNN_memorize/d=256: 6 unique leak fractions, full-leak Δ=+89.86 pts
+    [Fig6 curve] τ/σ=2/LR_lowcap/d=9: 6 unique leak fractions, full-leak Δ=+9.11 pts
+    [Fig6 curve] τ/σ=2/LR_lowcap/d=64: 6 unique leak fractions, full-leak Δ=+61.67 pts
+    [Fig6 curve] τ/σ=2/RF_highcap/d=9: 6 unique leak fractions, full-leak Δ=+81.87 pts
+    [Fig6 curve] τ/σ=2/RF_highcap/d=64: 6 unique leak fractions, full-leak Δ=+86.23 pts
+    [Fig6 curve] τ/σ=2/RF_highcap/d=256: 6 unique leak fractions, full-leak Δ=+76.83 pts
+wrote figs/fig6_capacity_dependence.pdf (26 KB)
+wrote figs/fig6_capacity_dependence.png (264 KB)
+
+=== fig7 ===
+    [Fig7 observed] KNN_memorize/cluster: coverage [0.0, 78.0, 89.3, 96.0, 97.3]%; widths [0.0, 0.0811, 0.0653, 0.05, 0.0362]; zero widths=1
+    [Fig7 fit] KNN_memorize/cluster: positive-width n=4, exponent=-0.350, width=4 pts crossing k≈429.7, extrapolated=False
+    [Fig7 observed] KNN_memorize/iid: coverage [63.3, 64.7, 66.0, 78.0, 76.7]%; widths [0.0828, 0.0606, 0.0384, 0.0272, 0.0195]; zero widths=0
+    [Fig7 fit] KNN_memorize/iid: positive-width n=5, exponent=-0.486, width=4 pts crossing k≈114.2, extrapolated=False
+    [Fig7 observed] LR_lowcap/cluster: coverage [0.0, 75.3, 90.0, 98.0, 96.7]%; widths [0.0, 0.0942, 0.0775, 0.0587, 0.043]; zero widths=1
+    [Fig7 fit] LR_lowcap/cluster: positive-width n=4, exponent=-0.342, width=4 pts crossing k≈708.0, extrapolated=True
+    [Fig7 observed] LR_lowcap/iid: coverage [49.3, 48.0, 62.0, 68.0, 61.3]%; widths [0.077, 0.0568, 0.0381, 0.0269, 0.0192]; zero widths=0
+    [Fig7 fit] LR_lowcap/iid: positive-width n=5, exponent=-0.463, width=4 pts crossing k≈106.1, extrapolated=False
+    [Fig7 observed] RF_highcap/cluster: coverage [0.0, 70.7, 92.7, 95.3, 98.0]%; widths [0.0, 0.0837, 0.0696, 0.0525, 0.0386]; zero widths=1
+    [Fig7 fit] RF_highcap/cluster: positive-width n=4, exponent=-0.338, width=4 pts crossing k≈517.5, extrapolated=True
+    [Fig7 observed] RF_highcap/iid: coverage [53.3, 54.7, 61.3, 66.0, 72.0]%; widths [0.0753, 0.0562, 0.0368, 0.0263, 0.0187]; zero widths=0
+    [Fig7 fit] RF_highcap/iid: positive-width n=5, exponent=-0.466, width=4 pts crossing k≈100.9, extrapolated=False
+    [Fig7 real] Raw: 114 plants / 6,539 frames; CI widths 2.42 / 1.38 pts.
+    [Fig7 real] Cropped: 87 plants / 4,547 frames; CI widths 3.43 / 1.64 pts.
+wrote figs/fig7_coverage_precision.pdf (28 KB)
+wrote figs/fig7_coverage_precision.png (278 KB)
+
+=== fig8 ===
+    [Fig8] dropped 13 ecotypes, 5308 raw rows; dataset-2 ecotype share 77.2% (17397/22542)
+    [Fig8 imbalance] same 8 ecotypes: dataset1 1997 rows vs dataset2 15400 rows
+wrote figs/fig8_class_retention.pdf (22 KB)
+wrote figs/fig8_class_retention.png (197 KB)
+
+=== fig9 ===
+    [Fig9 strict control] cropped/RF: all=84.56, shared-ID=25.34, random median=67.27, central95%=[47.19,91.32], random≤shared-ID=0/200; train/test plants=141/11, classes=6
+    [Fig9 strict control] cropped/LR: all=29.29, shared-ID=25.93, random median=26.34, central95%=[16.99,36.72], random≤shared-ID=91/200; train/test plants=141/11, classes=6
+wrote figs/fig9_identity_residue.pdf (22 KB)
+wrote figs/fig9_identity_residue.png (136 KB)
+
+=== fig10 ===
+    [Fig10 taxonomy] (kind, units, straddling)=[('named', 3, 0), ('camN', 6, 4), ('numeric+label', 3, 3), ('numeric', 36, 24)]
+    [Fig10 census] images=911, cases=168, acquisition units=48, straddling=31, cases on straddling=119, train/val/test=[118, 14, 36], filename-size matches=[0, 0]; no segmentation inference
+wrote figs/fig10_chronoroot.pdf (23 KB)
+wrote figs/fig10_chronoroot.png (219 KB)
+
+=== tables ===
+wrote table tab1_datasets: 2x12
+wrote table tab2_conflicts: 1x6
+wrote table tab2b_conflict_rows: 25x10
+wrote table tab2c_shared_plants: 61x4
+    [Tab2] shared=1592 class_changed=0 rep_changed=1592 pot_changed=0 all_stable=0 conflict_rows=1592 distinct_plants=61
+wrote table tab3_split_coverage: 8x9
+wrote table tab4_inflation: 24x13
+wrote table tab5_detectors: 18x17
+wrote table tab5b_roc: 28x10
+wrote table tab5c_nn_recall: 32x9
+    [Tab5] census=18 roc=28 nn=32; undefined recalls retained as NaN
+wrote table tab6_tost: 8x23
+wrote table tab6b_holm: 10x4
+    [Tab6 families] ['identity_drop_vs_class_size_matched_random', 'equivalence_TOST']
+
+DONE: 10 figures -> figs

@@ -1,0 +1,88 @@
+d=  9 tau/s= 0.3 LR_lowcap    clean=0.8206 delta@0.25=+1.55 delta@1.0=+6.33
+d=  9 tau/s= 0.3 RF_highcap   clean=0.8173 delta@0.25=+4.62 delta@1.0=+18.27
+d=  9 tau/s= 0.3 KNN_memorize clean=0.8272 delta@0.25=+4.09 delta@1.0=+17.28
+d=  9 tau/s= 1.0 LR_lowcap    clean=0.7811 delta@0.25=+1.53 delta@1.0=+7.29
+d=  9 tau/s= 1.0 RF_highcap   clean=0.7719 delta@0.25=+5.37 delta@1.0=+22.81
+d=  9 tau/s= 1.0 KNN_memorize clean=0.7538 delta@0.25=+5.68 delta@1.0=+24.62
+d=  9 tau/s= 2.0 LR_lowcap    clean=0.6208 delta@0.25=+2.74 delta@1.0=+11.93
+d=  9 tau/s= 2.0 RF_highcap   clean=0.5680 delta@0.25=+8.88 delta@1.0=+43.20
+d=  9 tau/s= 2.0 KNN_memorize clean=0.5165 delta@0.25=+8.87 delta@1.0=+48.35
+d= 64 tau/s= 0.3 LR_lowcap    clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d= 64 tau/s= 0.3 RF_highcap   clean=0.9989 delta@0.25=+0.01 delta@1.0=+0.11
+d= 64 tau/s= 0.3 KNN_memorize clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d= 64 tau/s= 1.0 LR_lowcap    clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d= 64 tau/s= 1.0 RF_highcap   clean=0.9988 delta@0.25=-0.06 delta@1.0=+0.12
+d= 64 tau/s= 1.0 KNN_memorize clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d= 64 tau/s= 2.0 LR_lowcap    clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d= 64 tau/s= 2.0 RF_highcap   clean=0.9954 delta@0.25=+0.05 delta@1.0=+0.46
+d= 64 tau/s= 2.0 KNN_memorize clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d=256 tau/s= 0.3 LR_lowcap    clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d=256 tau/s= 0.3 RF_highcap   clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d=256 tau/s= 0.3 KNN_memorize clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d=256 tau/s= 1.0 LR_lowcap    clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d=256 tau/s= 1.0 RF_highcap   clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d=256 tau/s= 1.0 KNN_memorize clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d=256 tau/s= 2.0 LR_lowcap    clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d=256 tau/s= 2.0 RF_highcap   clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+d=256 tau/s= 2.0 KNN_memorize clean=1.0000 delta@0.25=+0.00 delta@1.0=+0.00
+
+=== delta macro-F1 (percentage points) vs clean baseline ===
+leak_frac                        0.00  0.10  0.25   0.50   0.75   1.00
+d   tau_over_sigma model                                              
+9   0.3            KNN_memorize   0.0  1.46  4.09   9.56  10.77  17.28
+                   LR_lowcap      0.0  0.83  1.55   2.84   3.81   6.33
+                   RF_highcap     0.0  2.27  4.62   9.56  12.23  18.27
+    1.0            KNN_memorize   0.0  2.36  5.68  11.85  15.72  24.62
+                   LR_lowcap      0.0  1.17  1.53   3.84   5.29   7.29
+                   RF_highcap     0.0  2.20  5.37  11.06  14.92  22.81
+    2.0            KNN_memorize   0.0  4.71  8.87  23.50  30.71  48.35
+                   LR_lowcap      0.0  1.51  2.74   7.03   9.12  11.93
+                   RF_highcap     0.0  4.89  8.88  21.83  28.71  43.20
+64  0.3            KNN_memorize   0.0  0.00  0.00   0.00   0.00   0.00
+                   LR_lowcap      0.0  0.00  0.00   0.00   0.00   0.00
+                   RF_highcap     0.0 -0.03  0.01   0.02   0.11   0.11
+    1.0            KNN_memorize   0.0  0.00  0.00   0.00   0.00   0.00
+                   LR_lowcap      0.0  0.00  0.00   0.00   0.00   0.00
+                   RF_highcap     0.0 -0.12 -0.06  -0.04   0.12   0.12
+    2.0            KNN_memorize   0.0  0.00  0.00   0.00   0.00   0.00
+                   LR_lowcap      0.0  0.00  0.00   0.00   0.00   0.00
+                   RF_highcap     0.0  0.22  0.05   0.18   0.39   0.46
+256 0.3            KNN_memorize   0.0  0.00  0.00   0.00   0.00   0.00
+                   LR_lowcap      0.0  0.00  0.00   0.00   0.00   0.00
+                   RF_highcap     0.0  0.00  0.00   0.00   0.00   0.00
+    1.0            KNN_memorize   0.0  0.00  0.00   0.00   0.00   0.00
+                   LR_lowcap      0.0  0.00  0.00   0.00   0.00   0.00
+                   RF_highcap     0.0  0.00  0.00   0.00   0.00   0.00
+    2.0            KNN_memorize   0.0  0.00  0.00   0.00   0.00   0.00
+                   LR_lowcap      0.0  0.00  0.00   0.00   0.00   0.00
+                   RF_highcap     0.0  0.00  0.00   0.00   0.00   0.00
+
+=== inflation slope ===
+  d  tau_over_sigma        model  points_per_full_leak  slope_pts_per_10pct_leak
+  9             0.3 KNN_memorize                 17.28                     1.662
+  9             0.3    LR_lowcap                  6.33                     0.583
+  9             0.3   RF_highcap                 18.27                     1.749
+  9             1.0 KNN_memorize                 24.62                     2.359
+  9             1.0    LR_lowcap                  7.29                     0.711
+  9             1.0   RF_highcap                 22.81                     2.198
+  9             2.0 KNN_memorize                 48.35                     4.680
+  9             2.0    LR_lowcap                 11.93                     1.201
+  9             2.0   RF_highcap                 43.20                     4.189
+ 64             0.3 KNN_memorize                  0.00                     0.000
+ 64             0.3    LR_lowcap                  0.00                     0.000
+ 64             0.3   RF_highcap                  0.11                     0.014
+ 64             1.0 KNN_memorize                  0.00                     0.000
+ 64             1.0    LR_lowcap                  0.00                     0.000
+ 64             1.0   RF_highcap                  0.12                     0.020
+ 64             2.0 KNN_memorize                  0.00                     0.000
+ 64             2.0    LR_lowcap                  0.00                     0.000
+ 64             2.0   RF_highcap                  0.46                     0.041
+256             0.3 KNN_memorize                  0.00                     0.000
+256             0.3    LR_lowcap                  0.00                     0.000
+256             0.3   RF_highcap                  0.00                     0.000
+256             1.0 KNN_memorize                  0.00                     0.000
+256             1.0    LR_lowcap                  0.00                     0.000
+256             1.0   RF_highcap                  0.00                     0.000
+256             2.0 KNN_memorize                  0.00                     0.000
+256             2.0    LR_lowcap                  0.00                     0.000
+256             2.0   RF_highcap                  0.00                     0.000

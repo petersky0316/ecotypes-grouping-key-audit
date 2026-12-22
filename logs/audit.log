@@ -1,0 +1,89 @@
+
+[A] filename parse coverage
+  wrote A1_parse_coverage.csv: 2 rows
+
+[B] label consistency: filename ecotype vs class column
+  wrote B1_ecotype_label_consistency.csv: 2 rows
+
+[C] duplicated (dataset, filename) keys
+  raw: 62 rows over 31 keys, conflicting labels in 31 keys
+  wrote C1_within_table_dupkeys_raw.csv: 31 rows
+  cropped: 0
+
+[D] cross-dataset acquisition identity reconciliation
+  raw: shared filenames = 0
+  cropped: shared filenames = 1592
+  wrote D1_cross_dataset_summary_cropped.csv: 1 rows
+  wrote D2_cross_dataset_conflicts_cropped.csv: 1592 rows
+  cropped: plants spanning both datasets = 61, plants with >1 class label = 0
+  wrote D3_shared_plants_cropped.csv: 61 rows
+
+[E] class retention raw -> cropped
+  wrote E1_class_retention.csv: 38 rows
+  raw classes 38 -> cropped classes 25, dropped 13
+  classes with <5 replicates in cropped: 13
+
+[F] replicate-label provenance and longitudinal coverage
+  wrote F1_replicate_provenance.csv: 2 rows
+  wrote F2_replicate_series.csv: 1059 rows
+  wrote F3_series_summary.csv: 4 rows
+  table  parsed_rows  rep_matches_filename_suffix  rep_disagrees  agree_pct
+    raw        35021                        34990             31       99.9
+cropped        22542                        20943           1599       92.9
+  table             dataset  replicates  plants_per_rep_max  replicates_multi_plant  mean_dates  min_dates  zero_date
+cropped accessions_dataset1         230                   1                       0       16.07          8          0
+cropped accessions_dataset2         253                   1                       0       17.56          8          0
+    raw accessions_dataset1         363                   1                       0       19.98          8          0
+    raw accessions_dataset2         213                   1                       0       25.56         13          0
+
+[G] split config integrity
+  wrote G1_flat_NEW25split.csv: 230 rows
+  wrote G1_flat_NEW8split.csv: 253 rows
+  wrote G2_split_integrity.csv: 2 rows
+          split  classes  rep_labels  class_rep_pairs  pairs_with_conflicting_label  max_classes_per_rep_label  train  valid  test
+NEW25split.json       25          10              230                             0                         24    170     25    35
+ NEW8split.json        8          49              253                             0                          8    185     21    47
+  wrote G3_split_join_coverage.csv: 4 rows
+  table           split  rows  rows_joinable  join_pct
+    raw NEW25split.json 35021          12128      34.6
+    raw  NEW8split.json 35021          19447      55.5
+cropped NEW25split.json 22542          10153      45.0
+cropped  NEW8split.json 22542          16438      72.9
+
+[I] plant-level split leakage
+  raw: plants=575  plants with >1 replicate label=1
+  wrote I1_plant_to_replicate_raw.csv: 575 rows
+  raw: (class,replicate) groups=576  groups with >1 plant=0
+  wrote I2_replicate_to_plant_raw.csv: 576 rows
+  cropped: plants=483  plants with >1 replicate label=0
+  wrote I1_plant_to_replicate_cropped.csv: 483 rows
+  cropped: (class,replicate) groups=483  groups with >1 plant=0
+  wrote I2_replicate_to_plant_cropped.csv: 483 rows
+  wrote I3_split_join_leakage.csv: 4 rows
+  table      split  rows_total  rows_joinable  join_pct  plants_joined  plants_split_across_parts
+    raw NEW25split       35021          12128      34.6            271                          0
+    raw  NEW8split       35021          19447      55.5            236                          0
+cropped NEW25split       22542          10153      45.0            268                          0
+cropped  NEW8split       22542          16438      72.9            291                          0
+
+[J] merged-pool leakage and split coverage
+  cropped/NEW8split: 13/259 plants on both sides (683 rows)
+  wrote J1_split_coverage_by_dataset.csv: 8 rows
+  wrote J2_merged_pool_leakage.csv: 4 rows
+  table      split  plants_assigned  plants_on_both_sides  plant_leak_pct  rows_on_leaking_plants  rows_assigned
+    raw NEW25split              271                     0            0.00                       0          12128
+    raw  NEW8split              236                     0            0.00                       0          19447
+cropped NEW25split              268                     0            0.00                       0          10153
+cropped  NEW8split              259                    13            5.02                     683          16438
+
+[H] shipped sample images
+  wrote H1_sample_inventory.csv: 6 rows
+  dataset_dir             level2  plant_dirs  pngs
+LTU-1_dataset 01_pot_img_samples           1    43
+LTU-1_dataset      02_GUI_output           1    69
+LTU-1_dataset  03_canopy_focused           1    43
+LTU-2_dataset 01_pot_img_samples           1    95
+LTU-2_dataset      02_GUI_output           1   285
+LTU-2_dataset  03_canopy_focused           1    95
+
+DONE

@@ -1,0 +1,67 @@
+using interpreter: <HOME>/miniconda3/envs/pheno/bin/python
+environment: cpus=40 OMP_NUM_THREADS=8
+=== stage 1/15  audit.py
+    ok  audit.py -> logs/audit.log  2s
+
+DONE
+=== stage 2/15  exp.py
+    ok  exp.py -> logs/exp.log  1463s
+
+DONE -> out/EXP_results.csv
+=== stage 3/15  exp_paired_ci.py
+    ok  exp_paired_ci.py -> logs/exp_paired_ci.log  480s
+
+DONE -> out/EXP_paired_ci.csv
+=== stage 4/15  exp_tost.py
+    ok  exp_tost.py -> logs/exp_tost.log  679s
+Equivalent cells: 6/8 at +/-2 pts
+DONE -> out/EXP_equivalence.csv
+=== stage 5/15  exp_drift.py
+    ok  exp_drift.py -> logs/exp_drift.log  715s
+
+DONE -> out/EXP_drift_control.csv
+=== stage 6/15  sim.py
+    ok  sim.py -> logs/sim.log  318s
+256             2.0    LR_lowcap                  0.00                     0.000
+256             2.0   RF_highcap                  0.00                     0.000
+=== stage 7/15  sim_keys.py
+    ok  sim_keys.py -> logs/sim_keys.log  1481s
+
+merge-mode mean delta at q=1.0: 0.01 pts
+=== stage 8/15  sim_keys_groups.py
+    ok  sim_keys_groups.py -> logs/sim_keys_groups.log  41s
+
+DONE -> out/SIM_keyintegrity_groups.csv
+=== stage 9/15  sim_matched.py
+    ok  sim_matched.py -> logs/sim_matched.log  469s
+1.0    5.753
+2.0    6.277
+=== stage 10/15  sim_coverage.py
+    ok  sim_coverage.py -> logs/sim_coverage.log  121s
+
+DONE -> out/SIM_coverage.csv
+    ok  sim_coverage.py -> logs/sim_coverage_knn.log  53s
+
+DONE -> out/SIM_coverage_knn.csv
+=== stage 11/15  sim_detect.py
+    ok  sim_detect.py -> logs/sim_detect.log  739s
+
+DONE -> out/SIM_detectability.csv
+=== stage 12/15  diagnose.py
+    ok  diagnose.py -> logs/diagnose.log  22s
+
+DONE -> out/DIAG_detector_census.csv
+=== stage 13/15  external_chronoroot.py
+    ok  external_chronoroot.py -> logs/external.log  1s
+
+DONE -> out/EXT_chronoroot_census.csv
+=== stage 14/15  stats_finalize.py
+    ok  stats_finalize.py -> logs/stats_finalize.log  0s
+
+DONE
+=== stage 15/15  make_figs.py
+    ok  make_figs.py -> logs/figs.log  10s
+
+DONE: 10 figures -> figs
+=== all stages complete
+figures: 10 pdf / 56 csv

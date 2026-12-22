@@ -1,0 +1,43 @@
+LR_lowcap     sep=0.94 estimand=0.3807 classes=25 [67s]
+    k=  25 plants (1/class) iid      coverage= 49.3% width=0.0770 bias=-0.0248
+    k=  25 plants (1/class) cluster  coverage=  0.0% width=0.0000 bias=-0.0187
+    k=  50 plants (2/class) iid      coverage= 48.0% width=0.0568 bias=-0.0149
+    k=  50 plants (2/class) cluster  coverage= 75.3% width=0.0942 bias=-0.0171
+    k= 125 plants (5/class) iid      coverage= 62.0% width=0.0381 bias=-0.0021
+    k= 125 plants (5/class) cluster  coverage= 90.0% width=0.0775 bias=-0.0040
+    k= 250 plants (10/class) iid      coverage= 68.0% width=0.0269 bias=-0.0002
+    k= 250 plants (10/class) cluster  coverage= 98.0% width=0.0587 bias=-0.0017
+    k= 500 plants (20/class) iid      coverage= 61.3% width=0.0192 bias=+0.0005
+    k= 500 plants (20/class) cluster  coverage= 96.7% width=0.0430 bias=+0.0002
+RF_highcap    sep=0.94 estimand=0.3408 classes=25 [80s]
+    k=  25 plants (1/class) iid      coverage= 53.3% width=0.0753 bias=-0.0218
+    k=  25 plants (1/class) cluster  coverage=  0.0% width=0.0000 bias=-0.0159
+    k=  50 plants (2/class) iid      coverage= 54.7% width=0.0562 bias=-0.0132
+    k=  50 plants (2/class) cluster  coverage= 70.7% width=0.0837 bias=-0.0147
+    k= 125 plants (5/class) iid      coverage= 61.3% width=0.0368 bias=-0.0016
+    k= 125 plants (5/class) cluster  coverage= 92.7% width=0.0696 bias=-0.0030
+    k= 250 plants (10/class) iid      coverage= 66.0% width=0.0263 bias=+0.0003
+    k= 250 plants (10/class) cluster  coverage= 95.3% width=0.0525 bias=-0.0009
+    k= 500 plants (20/class) iid      coverage= 72.0% width=0.0187 bias=+0.0012
+    k= 500 plants (20/class) cluster  coverage= 98.0% width=0.0386 bias=+0.0008
+
+=== empirical coverage of a nominal 95% interval ===
+scheme    cluster   iid
+k_plants               
+25            0.0  51.3
+50           73.0  51.4
+125          91.4  61.6
+250          96.6  67.0
+500          97.4  66.6
+
+=== mean CI width ===
+model    LR_lowcap         RF_highcap        
+scheme     cluster     iid    cluster     iid
+k_plants                                     
+25          0.0000  0.0770     0.0000  0.0753
+50          0.0942  0.0568     0.0837  0.0562
+125         0.0775  0.0381     0.0696  0.0368
+250         0.0587  0.0269     0.0525  0.0263
+500         0.0430  0.0192     0.0386  0.0187
+
+DONE -> out/SIM_coverage.csv

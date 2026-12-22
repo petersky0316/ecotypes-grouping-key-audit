@@ -1,0 +1,44 @@
+  raw/RF/seed0: frame=0.8113 plant=0.0665 delta=+74.48 pts CI[+71.73,+77.07] descriptive positive signs 113/115
+  raw/RF/seed1: frame=0.8040 plant=0.0761 delta=+72.79 pts CI[+70.46,+74.79] descriptive positive signs 114/115
+  raw/RF/seed2: frame=0.8488 plant=0.0597 delta=+78.91 pts CI[+74.36,+81.01] descriptive positive signs 111/114
+  raw/RF/seed3: frame=0.8240 plant=0.0419 delta=+78.21 pts CI[+74.66,+80.32] descriptive positive signs 115/115
+  raw/RF/seed4: frame=0.8035 plant=0.0622 delta=+74.13 pts CI[+71.52,+77.14] descriptive positive signs 113/114
+  raw/LR/seed0: frame=0.1412 plant=0.0643 delta=+7.69 pts CI[+4.99,+9.49] descriptive positive signs 45/115
+  raw/LR/seed1: frame=0.1561 plant=0.0966 delta=+5.95 pts CI[+4.14,+7.22] descriptive positive signs 42/115
+  raw/LR/seed2: frame=0.1597 plant=0.0779 delta=+8.18 pts CI[+5.36,+10.22] descriptive positive signs 40/114
+  raw/LR/seed3: frame=0.1004 plant=0.0429 delta=+5.75 pts CI[+3.79,+7.65] descriptive positive signs 42/115
+  raw/LR/seed4: frame=0.1597 plant=0.0715 delta=+8.82 pts CI[+6.45,+10.97] descriptive positive signs 49/114
+  raw/HGB/seed0: frame=0.6628 plant=0.0607 delta=+60.22 pts CI[+56.29,+62.60] descriptive positive signs 111/115
+  raw/HGB/seed1: frame=0.4728 plant=0.0721 delta=+40.07 pts CI[+36.71,+42.92] descriptive positive signs 103/115
+  raw/HGB/seed2: frame=0.7015 plant=0.0509 delta=+65.06 pts CI[+58.33,+67.02] descriptive positive signs 109/114
+  raw/HGB/seed3: frame=0.6538 plant=0.0499 delta=+60.38 pts CI[+55.93,+63.08] descriptive positive signs 111/115
+  raw/HGB/seed4: frame=0.6697 plant=0.0782 delta=+59.15 pts CI[+56.18,+61.65] descriptive positive signs 108/114
+  cropped/RF/seed0: frame=0.3669 plant=0.1068 delta=+26.01 pts CI[+22.16,+28.47] descriptive positive signs 67/84
+  cropped/RF/seed1: frame=0.3915 plant=0.1104 delta=+28.12 pts CI[+23.19,+31.28] descriptive positive signs 68/84
+  cropped/RF/seed2: frame=0.4909 plant=0.0858 delta=+40.52 pts CI[+34.83,+43.73] descriptive positive signs 68/84
+  cropped/RF/seed3: frame=0.3862 plant=0.0975 delta=+28.87 pts CI[+25.26,+31.53] descriptive positive signs 67/84
+  cropped/RF/seed4: frame=0.4453 plant=0.1127 delta=+33.26 pts CI[+26.53,+36.48] descriptive positive signs 72/84
+  cropped/LR/seed0: frame=0.0823 plant=0.0543 delta=+2.79 pts CI[+1.70,+3.77] descriptive positive signs 28/84
+  cropped/LR/seed1: frame=0.1227 plant=0.0935 delta=+2.92 pts CI[+1.27,+4.20] descriptive positive signs 22/84
+  cropped/LR/seed2: frame=0.1019 plant=0.0790 delta=+2.29 pts CI[+1.17,+3.37] descriptive positive signs 27/84
+  cropped/LR/seed3: frame=0.1174 plant=0.0782 delta=+3.92 pts CI[+2.61,+5.35] descriptive positive signs 28/84
+  cropped/LR/seed4: frame=0.1170 plant=0.0666 delta=+5.05 pts CI[+2.78,+7.50] descriptive positive signs 31/84
+  cropped/HGB/seed0: frame=0.3705 plant=0.1081 delta=+26.25 pts CI[+22.94,+28.81] descriptive positive signs 66/84
+  cropped/HGB/seed1: frame=0.3381 plant=0.1060 delta=+23.21 pts CI[+17.62,+26.75] descriptive positive signs 64/84
+  cropped/HGB/seed2: frame=0.3650 plant=0.1034 delta=+26.16 pts CI[+21.32,+29.34] descriptive positive signs 60/84
+  cropped/HGB/seed3: frame=0.3201 plant=0.1013 delta=+21.88 pts CI[+17.21,+24.64] descriptive positive signs 57/84
+  cropped/HGB/seed4: frame=0.3438 plant=0.1090 delta=+23.49 pts CI[+17.99,+26.47] descriptive positive signs 57/84
+
+=== mean over seeds ===
+               macro_f1_frame  macro_f1_plant  delta_pts  ci_lo_pts  ci_hi_pts  boot_excl_zero_pct
+table   model                                                                                     
+cropped HGB            0.3475          0.1056     24.198     19.416     27.202               100.0
+        LR             0.1083          0.0743      3.394      1.906      4.838               100.0
+        RF             0.4162          0.1026     31.356     26.394     34.298               100.0
+raw     HGB            0.6321          0.0624     56.976     52.688     59.454               100.0
+        LR             0.1434          0.0706      7.278      4.946      9.110               100.0
+        RF             0.8183          0.0613     75.704     72.546     78.066               100.0
+
+cells whose bootstrap CI excludes 0: 30/30
+
+DONE -> out/EXP_paired_ci.csv

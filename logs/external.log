@@ -1,0 +1,37 @@
+  pixel probe: 1 distinct (mode,size) over 60 frames: ('L', (3280, 2464))x60
+
+### ArabidopsisDataset.zip: 911 images / 168 cases / 48 group folders (4 categories)
+  sub-kind taxonomy: True units single-kind, 48 units, 4 kinds {'camN': np.int64(18), 'named': np.int64(6), 'numeric': np.int64(133), 'numeric+label': np.int64(11)}
+  TomatoDataset.zip: no PNG cases found -- skipped
+
+=== external identity census ===
+           dataset  images  cases  group_folders  cases_per_group_mean  cases_per_group_max  duplicate_image_keys  cases_holding_a_duplicate  case_pct_with_duplicate  duplicates_across_group_folders  dup_cases_in_holdout_replay  groups_with_several_cases  groups_straddling_folds  group_straddle_pct  cases_on_straddling_groups  case_pct_on_straddling_groups  expected_straddling_groups_any_order  collision_pairs_reconstructed_train_vs_holdout  holdout_share_of_non_mv_cases  train_cases  val_cases  test_cases
+ArabidopsisDataset     911    168             48                   3.5                    4                     0                          0                      0.0                                0                            0                         45                       31                64.6                         119                           70.8                                  30.9                                               0                            0.3          118         14          36
+
+collision detail rows: 31 -> out/EXT_chronoroot_collisions.csv
+                        kind            dataset                                file                                                                                                                                                                             cases          sides
+one_acquisition_several_keys ArabidopsisDataset  Etiolation|rpi101_2024-07-29_14-47                                              Etiolation|rpi101_2024-07-29_14-47|1 listo + Etiolation|rpi101_2024-07-29_14-47|2 listo + Etiolation|rpi101_2024-07-29_14-47|3 listo     test|train
+one_acquisition_several_keys ArabidopsisDataset  Etiolation|rpi101_2024-11-06_15-18                         Etiolation|rpi101_2024-11-06_15-18|1 + Etiolation|rpi101_2024-11-06_15-18|2 + Etiolation|rpi101_2024-11-06_15-18|3 + Etiolation|rpi101_2024-11-06_15-18|4     test|train
+one_acquisition_several_keys ArabidopsisDataset  Etiolation|rpi102_2024-06-11_14-10 Etiolation|rpi102_2024-06-11_14-10|1 listo + Etiolation|rpi102_2024-06-11_14-10|2 listo + Etiolation|rpi102_2024-06-11_14-10|3 listo + Etiolation|rpi102_2024-06-11_14-10|4 listo      train|val
+one_acquisition_several_keys ArabidopsisDataset  Etiolation|rpi102_2024-07-29_14-54 Etiolation|rpi102_2024-07-29_14-54|1 listo + Etiolation|rpi102_2024-07-29_14-54|2 listo + Etiolation|rpi102_2024-07-29_14-54|3 listo + Etiolation|rpi102_2024-07-29_14-54|4 listo     test|train
+one_acquisition_several_keys ArabidopsisDataset  Etiolation|rpi103_2024-11-06_15-23                         Etiolation|rpi103_2024-11-06_15-23|1 + Etiolation|rpi103_2024-11-06_15-23|2 + Etiolation|rpi103_2024-11-06_15-23|3 + Etiolation|rpi103_2024-11-06_15-23|4      train|val
+one_acquisition_several_keys ArabidopsisDataset  Etiolation|rpi103_2025-07-02_14-36                         Etiolation|rpi103_2025-07-02_14-36|1 + Etiolation|rpi103_2025-07-02_14-36|2 + Etiolation|rpi103_2025-07-02_14-36|3 + Etiolation|rpi103_2025-07-02_14-36|4     test|train
+one_acquisition_several_keys ArabidopsisDataset Germination|rpi101_2024-09-06_16-14                     Germination|rpi101_2024-09-06_16-14|1 + Germination|rpi101_2024-09-06_16-14|2 + Germination|rpi101_2024-09-06_16-14|3 + Germination|rpi101_2024-09-06_16-14|4 test|train|val
+one_acquisition_several_keys ArabidopsisDataset  Germination|rpi12_2024-07-02_14-40                         Germination|rpi12_2024-07-02_14-40|1 + Germination|rpi12_2024-07-02_14-40|2 + Germination|rpi12_2024-07-02_14-40|3 + Germination|rpi12_2024-07-02_14-40|4 test|train|val
+one_acquisition_several_keys ArabidopsisDataset  Germination|rpi12_2024-07-08_15-50                         Germination|rpi12_2024-07-08_15-50|1 + Germination|rpi12_2024-07-08_15-50|2 + Germination|rpi12_2024-07-08_15-50|3 + Germination|rpi12_2024-07-08_15-50|4     test|train
+one_acquisition_several_keys ArabidopsisDataset  Germination|rpi12_2024-07-16_10-09                         Germination|rpi12_2024-07-16_10-09|1 + Germination|rpi12_2024-07-16_10-09|2 + Germination|rpi12_2024-07-16_10-09|3 + Germination|rpi12_2024-07-16_10-09|4 test|train|val
+one_acquisition_several_keys ArabidopsisDataset  Germination|rpi20_2024-07-16_10-10                         Germination|rpi20_2024-07-16_10-10|1 + Germination|rpi20_2024-07-16_10-10|2 + Germination|rpi20_2024-07-16_10-10|3 + Germination|rpi20_2024-07-16_10-10|4     test|train
+one_acquisition_several_keys ArabidopsisDataset  Germination|rpi20_2024-07-22_13-31                         Germination|rpi20_2024-07-22_13-31|1 + Germination|rpi20_2024-07-22_13-31|2 + Germination|rpi20_2024-07-22_13-31|3 + Germination|rpi20_2024-07-22_13-31|4     test|train
+
+=== acquisition-unit taxonomy (48 units) ===
+ArabidopsisDataset: mixed-sub-kind units=0, names in >1 category=2
+               units  straddling  images  cases
+sub_kind                                       
+camN               6           4     139     18
+named              3           0     114      6
+numeric           36          24     614    133
+numeric+label      3           3      44     11
+
+DONE -> out/EXT_chronoroot_taxonomy.csv
+
+DONE -> out/EXT_chronoroot_census.csv

@@ -1,0 +1,5 @@
+table,split,plants_assigned,plants_on_both_sides,plant_leak_pct,rows_on_leaking_plants,rows_assigned
+raw,NEW25split,271,0,0.0,0,12128
+raw,NEW8split,236,0,0.0,0,19447
+cropped,NEW25split,268,0,0.0,0,10153
+cropped,NEW8split,259,13,5.02,683,16438

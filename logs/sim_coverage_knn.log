@@ -1,0 +1,32 @@
+KNN_memorize  sep=1.43 estimand=0.4612 classes=25 [63s]
+    k=  25 plants (1/class) iid      coverage= 63.3% width=0.0828 bias=-0.0152
+    k=  25 plants (1/class) cluster  coverage=  0.0% width=0.0000 bias=-0.0080
+    k=  50 plants (2/class) iid      coverage= 64.7% width=0.0606 bias=-0.0089
+    k=  50 plants (2/class) cluster  coverage= 78.0% width=0.0811 bias=-0.0092
+    k= 125 plants (5/class) iid      coverage= 66.0% width=0.0384 bias=-0.0013
+    k= 125 plants (5/class) cluster  coverage= 89.3% width=0.0653 bias=-0.0022
+    k= 250 plants (10/class) iid      coverage= 78.0% width=0.0272 bias=+0.0006
+    k= 250 plants (10/class) cluster  coverage= 96.0% width=0.0500 bias=-0.0001
+    k= 500 plants (20/class) iid      coverage= 76.7% width=0.0195 bias=+0.0012
+    k= 500 plants (20/class) cluster  coverage= 97.3% width=0.0362 bias=+0.0010
+
+=== empirical coverage of a nominal 95% interval ===
+scheme    cluster   iid
+k_plants               
+25            0.0  63.3
+50           78.0  64.7
+125          89.3  66.0
+250          96.0  78.0
+500          97.3  76.7
+
+=== mean CI width ===
+model    KNN_memorize        
+scheme        cluster     iid
+k_plants                     
+25             0.0000  0.0828
+50             0.0811  0.0606
+125            0.0653  0.0384
+250            0.0500  0.0272
+500            0.0362  0.0195
+
+DONE -> out/SIM_coverage_knn.csv

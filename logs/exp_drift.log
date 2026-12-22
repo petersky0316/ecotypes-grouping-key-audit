@@ -1,0 +1,38 @@
+
+### raw: ds1 plants=362 ds2 plants=213 shared=0 (0.0% of the union)
+  RF [as_published] all_plants macro_f1=0.1007 train=20882/213p test=2533/79p classes=8
+  RF [as_published] drop_shared macro_f1=0.1007 train=20882/213p test=2533/79p classes=8
+  RF: no identity overlap -> random control undefined
+  RF [class_matched_to_identity_drop] all_plants macro_f1=0.1007 train=20882/213p test=2533/79p classes=8
+  RF [class_matched_to_identity_drop] drop_shared macro_f1=0.1007 train=20882/213p test=2533/79p classes=8
+  RF: no identity overlap -> random control undefined
+  LR [as_published] all_plants macro_f1=0.0250 train=20882/213p test=2533/79p classes=8
+  LR [as_published] drop_shared macro_f1=0.0250 train=20882/213p test=2533/79p classes=8
+  LR: no identity overlap -> random control undefined
+  LR [class_matched_to_identity_drop] all_plants macro_f1=0.0250 train=20882/213p test=2533/79p classes=8
+  LR [class_matched_to_identity_drop] drop_shared macro_f1=0.0250 train=20882/213p test=2533/79p classes=8
+  LR: no identity overlap -> random control undefined
+
+### cropped: ds1 plants=230 ds2 plants=253 shared=61 (14.5% of the union)
+  RF [as_published] all_plants macro_f1=0.8631 train=15400/253p test=1997/72p classes=8
+  RF [as_published] drop_shared macro_f1=0.2534 train=10166/141p test=307/11p classes=6
+  RF [as_published] drop_random median=0.6917 5-95%=0.6242-0.7726 | identity-drop below all draws: 0.0% (p<=0.005)
+  RF [class_matched_to_identity_drop] all_plants macro_f1=0.8456 train=11344/186p test=1551/56p classes=6
+  RF [class_matched_to_identity_drop] drop_shared macro_f1=0.2534 train=10166/141p test=307/11p classes=6
+  RF [class_matched_to_identity_drop] drop_random median=0.7027 5-95%=0.6132-0.7825 | identity-drop below all draws: 0.0% (p<=0.005)
+  LR [as_published] all_plants macro_f1=0.2186 train=15400/253p test=1997/72p classes=8
+  LR [as_published] drop_shared macro_f1=0.2593 train=10166/141p test=307/11p classes=6
+  LR [as_published] drop_random median=0.2048 5-95%=0.1748-0.2318 | identity-drop below all draws: 100.0% (p<=1.000)
+  LR [class_matched_to_identity_drop] all_plants macro_f1=0.2929 train=11344/186p test=1551/56p classes=6
+  LR [class_matched_to_identity_drop] drop_shared macro_f1=0.2593 train=10166/141p test=307/11p classes=6
+  LR [class_matched_to_identity_drop] drop_random median=0.2822 5-95%=0.2447-0.3158 | identity-drop below all draws: 15.5% (p<=0.159)
+
+=== summary ===
+cropped/LR/as_published: all=0.2186 identity-drop=0.2593 random-drop 95%CI=[0.1722,0.2379] n=200 identity-cost=-4.1 pts random-cost=+1.4 pts classes=6
+cropped/LR/class_matched_to_identity_drop: all=0.2929 identity-drop=0.2593 random-drop 95%CI=[0.2378,0.3243] n=200 identity-cost=+3.4 pts random-cost=+1.1 pts classes=6
+cropped/RF/as_published: all=0.8631 identity-drop=0.2534 random-drop 95%CI=[0.6082,0.7821] n=200 identity-cost=+61.0 pts random-cost=+17.1 pts classes=6
+cropped/RF/class_matched_to_identity_drop: all=0.8456 identity-drop=0.2534 random-drop 95%CI=[0.6075,0.7930] n=200 identity-cost=+59.2 pts random-cost=+14.3 pts classes=6
+
+resolution: 200 draws -> empirical p floor 0.00498; a Holm family of 4 cells can reach no lower than 0.0199
+
+DONE -> out/EXP_drift_control.csv

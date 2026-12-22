@@ -1,0 +1,2 @@
+dataset,images,cases,group_folders,cases_per_group_mean,cases_per_group_max,duplicate_image_keys,cases_holding_a_duplicate,case_pct_with_duplicate,duplicates_across_group_folders,dup_cases_in_holdout_replay,groups_with_several_cases,groups_straddling_folds,group_straddle_pct,cases_on_straddling_groups,case_pct_on_straddling_groups,expected_straddling_groups_any_order,collision_pairs_reconstructed_train_vs_holdout,holdout_share_of_non_mv_cases,train_cases,val_cases,test_cases
+ArabidopsisDataset,911,168,48,3.5,4,0,0,0.0,0,0,45,31,64.6,119,70.8,30.9,0,0.3,118,14,36

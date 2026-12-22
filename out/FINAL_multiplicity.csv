@@ -1,0 +1,11 @@
+family,test,p_adj_holm,survives_holm_005
+identity_drop_vs_class_size_matched_random,cropped/LR/class_and_size_matched,0.4577114427860697,False
+identity_drop_vs_class_size_matched_random,cropped/RF/class_and_size_matched,0.009950248756218905,True
+equivalence_TOST,raw/LR/rep_within_minus_plant,6.028589639519304e-07,True
+equivalence_TOST,raw/LR/rep_pooled_minus_plant,3.9710019995180436e-06,True
+equivalence_TOST,raw/RF/rep_within_minus_plant,1.4838260079207114e-05,True
+equivalence_TOST,raw/RF/rep_pooled_minus_plant,9.810259115723606e-06,True
+equivalence_TOST,cropped/LR/rep_within_minus_plant,1.4838260079207114e-05,True
+equivalence_TOST,cropped/LR/rep_pooled_minus_plant,2.203939430386291e-05,True
+equivalence_TOST,cropped/RF/rep_within_minus_plant,1.0,False
+equivalence_TOST,cropped/RF/rep_pooled_minus_plant,1.0,False

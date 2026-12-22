@@ -1,0 +1,22 @@
+    [Fig3 stress endpoint] cropped/LR: +2.94 pts
+    [Fig3 stress endpoint] cropped/RF: +88.55 pts
+    [Fig3 stress endpoint] raw/LR: +5.80 pts
+    [Fig3 stress endpoint] raw/RF: +93.36 pts
+    [Fig3 ceiling] 18/27 clean cells ≥99%
+    [Fig3 comparison] cropped/LR: pooled−within +1.43 ± 1.60 SD; simulation range [-0.27, +9.39], cells=5, calibrated=False
+    [Fig3 comparison] cropped/RF: pooled−within +2.06 ± 1.66 SD; simulation range [+0.24, +10.45], cells=6, calibrated=True
+    [Fig3 comparison] raw/LR: pooled−within -0.53 ± 1.42 SD; simulation range [-0.01, +0.11], cells=5, calibrated=True
+    [Fig3 comparison] raw/RF: pooled−within +0.05 ± 1.16 SD; simulation range [-0.01, +0.12], cells=6, calibrated=True
+wrote figs/fig3_measured_vs_simulated.pdf (29 KB)
+wrote figs/fig3_measured_vs_simulated.png (243 KB)
+    [Fig4 structural] fragment, d=9, τ/σ=2, RF: 844 keys, 422 plants; any-fold exposure 82.31% plants / 82.95% rows; worst-fold 34.36% plants / 35.04% rows at q=1.0
+    [Fig4 structural] merge, d=9, τ/σ=2, RF: 211 keys, 422 plants; any-fold exposure 0.0% plants / 0.0% rows; worst-fold 0.0% plants / 0.0% rows at q=1.0
+    [Fig4 metric] fragment: range -0.72 to +66.47 pts; fixed τ/σ=2
+    [Fig4 metric] merge: range -1.92 to +1.86 pts; fixed τ/σ=2
+    [Fig4 real] fragmented raw 1/575, cropped 0/483; merged 0/483
+wrote figs/fig4_fragment_vs_merge.pdf (31 KB)
+wrote figs/fig4_fragment_vs_merge.png (314 KB)
+    [Fig8] dropped 13 ecotypes, 5308 raw rows; dataset-2 ecotype share 77.2% (17397/22542)
+    [Fig8 imbalance] same 8 ecotypes: dataset1 1997 rows vs dataset2 15400 rows
+wrote figs/fig8_class_retention.pdf (22 KB)
+wrote figs/fig8_class_retention.png (197 KB)

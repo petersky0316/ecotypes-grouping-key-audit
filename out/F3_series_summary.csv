@@ -1,0 +1,5 @@
+table,dataset,replicates,plants_per_rep_max,replicates_multi_plant,mean_dates,min_dates,zero_date
+cropped,accessions_dataset1,230,1,0,16.07,8,0
+cropped,accessions_dataset2,253,1,0,17.56,8,0
+raw,accessions_dataset1,363,1,0,19.98,8,0
+raw,accessions_dataset2,213,1,0,25.56,13,0

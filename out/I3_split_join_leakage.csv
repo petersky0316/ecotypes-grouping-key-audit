@@ -1,0 +1,5 @@
+table,split,rows_total,rows_joinable,join_pct,plants_joined,plants_split_across_parts
+raw,NEW25split,35021,12128,34.6,271,0
+raw,NEW8split,35021,19447,55.5,236,0
+cropped,NEW25split,22542,10153,45.0,268,0
+cropped,NEW8split,22542,16438,72.9,291,0

@@ -1,0 +1,5 @@
+exp,table,scheme,n_units,point,ci_lo,ci_hi,ci_width,sd
+confidence_intervals,raw,iid_image_bootstrap,6539,0.0753,0.0682,0.082,0.0138,0.0037
+confidence_intervals,raw,plant_cluster_bootstrap,114,0.0753,0.0624,0.0866,0.0242,0.0061
+confidence_intervals,cropped,iid_image_bootstrap,4547,0.1046,0.0957,0.1122,0.0164,0.0043
+confidence_intervals,cropped,plant_cluster_bootstrap,87,0.1046,0.0861,0.1204,0.0343,0.0089

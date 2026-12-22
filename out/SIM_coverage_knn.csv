@@ -1,0 +1,11 @@
+k_plants,k_per_class,scheme,model,coverage_pct,mean_ci_width,mean_bias,d,tau_over_sigma,sep_used,estimand,calib_gap,n_classes_sampled
+25,1,iid,KNN_memorize,63.3,0.0828,-0.0152,9,1.0,1.432,0.4612,0.027,25
+25,1,cluster,KNN_memorize,0.0,0.0,-0.008,9,1.0,1.432,0.4612,0.027,25
+50,2,iid,KNN_memorize,64.7,0.0606,-0.0089,9,1.0,1.432,0.4612,0.027,25
+50,2,cluster,KNN_memorize,78.0,0.0811,-0.0092,9,1.0,1.432,0.4612,0.027,25
+125,5,iid,KNN_memorize,66.0,0.0384,-0.0013,9,1.0,1.432,0.4612,0.027,25
+125,5,cluster,KNN_memorize,89.3,0.0653,-0.0022,9,1.0,1.432,0.4612,0.027,25
+250,10,iid,KNN_memorize,78.0,0.0272,0.0006,9,1.0,1.432,0.4612,0.027,25
+250,10,cluster,KNN_memorize,96.0,0.05,-0.0001,9,1.0,1.432,0.4612,0.027,25
+500,20,iid,KNN_memorize,76.7,0.0195,0.0012,9,1.0,1.432,0.4612,0.027,25
+500,20,cluster,KNN_memorize,97.3,0.0362,0.001,9,1.0,1.432,0.4612,0.027,25

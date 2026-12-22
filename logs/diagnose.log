@@ -1,0 +1,58 @@
+  raw/NEW25split: GT 0 plants / 0 rows | D1=0 D2=0 D3=0 D4=0
+  raw/NEW8split: GT 0 plants / 0 rows | D1=0 D2=0 D3=0 D4=0
+  cropped/NEW25split: GT 0 plants / 0 rows | D1=0 D2=0 D3=0 D4=0
+  cropped/NEW8split: GT 13 plants / 683 rows | D1=13 D2=0 D3=13 D4=0
+
+=== detector census ===
+  table      split                    detector  leaking_plants_gt  leaking_rows_gt  plants_flagged  rows_flagged  plant_recall_pct  false_flag_plants needs_filename_schema  plants  fragmented_plants  fragmentation_pct  rows_on_fragmented_plants  n_rep_keys  merge_deficit_plants  images_per_key_mean
+    raw NEW25split     D1_exact_feature_vector                0.0              0.0             0.0           0.0               NaN                0.0                 False     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+    raw NEW25split     D2_dup_dataset_filename                0.0              0.0             0.0           0.0               NaN                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+    raw NEW25split D3_dup_filename_any_dataset                0.0              0.0             0.0           0.0               NaN                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+    raw NEW25split  D4_dup_class_replicate_key                0.0              0.0             0.0           0.0               NaN                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+    raw  NEW8split     D1_exact_feature_vector                0.0              0.0             0.0           0.0               NaN                0.0                 False     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+    raw  NEW8split     D2_dup_dataset_filename                0.0              0.0             0.0           0.0               NaN                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+    raw  NEW8split D3_dup_filename_any_dataset                0.0              0.0             0.0           0.0               NaN                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+    raw  NEW8split  D4_dup_class_replicate_key                0.0              0.0             0.0           0.0               NaN                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+    raw split_free       D5_D6_identity_census                NaN              NaN             NaN           NaN               NaN                NaN                   NaN   575.0                1.0               0.17                       62.0       530.0                  45.0                66.08
+cropped NEW25split     D1_exact_feature_vector                0.0              0.0             0.0           0.0               NaN                0.0                 False     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+cropped NEW25split     D2_dup_dataset_filename                0.0              0.0             0.0           0.0               NaN                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+cropped NEW25split D3_dup_filename_any_dataset                0.0              0.0             0.0           0.0               NaN                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+cropped NEW25split  D4_dup_class_replicate_key                0.0              0.0             0.0           0.0               NaN                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+cropped  NEW8split     D1_exact_feature_vector               13.0            683.0            13.0         666.0             100.0                0.0                 False     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+cropped  NEW8split     D2_dup_dataset_filename               13.0            683.0             0.0           0.0               0.0                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+cropped  NEW8split D3_dup_filename_any_dataset               13.0            683.0            13.0         666.0             100.0                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+cropped  NEW8split  D4_dup_class_replicate_key               13.0            683.0             0.0           0.0               0.0                0.0                  True     NaN                NaN                NaN                        NaN         NaN                   NaN                  NaN
+cropped split_free       D5_D6_identity_census                NaN              NaN             NaN           NaN               NaN                NaN                   NaN   422.0               61.0              14.45                     3289.0       445.0                 -23.0                50.66
+
+=== content-duplicate detector ROC (no filenames used) ===
+  table      split                  rule      eps  leaking_plants_gt  pairs_flagged  plants_flagged  recall_pct  false_flag_plants  precision_pct
+    raw NEW25split           eps_exact_0 0.000000                  0              0               0         NaN                  0           0.00
+    raw NEW25split eps_label_free_median 0.554383                  0            316             143         NaN                143           0.00
+    raw NEW25split                eps_q0 0.314131                  0             10              14         NaN                 14           0.00
+    raw NEW25split                eps_q1 0.466822                  0             93              70         NaN                 70           0.00
+    raw NEW25split                eps_q5 0.591720                  0            464             166         NaN                166           0.00
+    raw NEW25split               eps_q25 0.807949                  0           2318             260         NaN                260           0.00
+    raw NEW25split               eps_q50 0.981731                  0           4635             269         NaN                269           0.00
+    raw  NEW8split           eps_exact_0 0.000000                  0              0               0         NaN                  0           0.00
+    raw  NEW8split eps_label_free_median 0.594180                  0           1028             189         NaN                189           0.00
+    raw  NEW8split                eps_q0 0.339145                  0             14              25         NaN                 25           0.00
+    raw  NEW8split                eps_q1 0.444689                  0            133             114         NaN                114           0.00
+    raw  NEW8split                eps_q5 0.556130                  0            661             182         NaN                182           0.00
+    raw  NEW8split               eps_q25 0.735168                  0           3304             200         NaN                200           0.00
+    raw  NEW8split               eps_q50 0.894743                  0           6608             212         NaN                212           0.00
+cropped NEW25split           eps_exact_0 0.000000                  0              0               0         NaN                  0           0.00
+cropped NEW25split eps_label_free_median 0.457400                  0           1124             244         NaN                244           0.00
+cropped NEW25split                eps_q0 0.219570                  0              8              14         NaN                 14           0.00
+cropped NEW25split                eps_q1 0.286596                  0             76              83         NaN                 83           0.00
+cropped NEW25split                eps_q5 0.366261                  0            380             180         NaN                180           0.00
+cropped NEW25split               eps_q25 0.518949                  0           1899             261         NaN                261           0.00
+cropped NEW25split               eps_q50 0.663702                  0           3798             268         NaN                268           0.00
+cropped  NEW8split           eps_exact_0 0.000000                 13            333              13       100.0                  0         100.00
+cropped  NEW8split eps_label_free_median 0.386260                 13           2947             244       100.0                231           5.33
+cropped  NEW8split                eps_q0 0.000000                 13            333              13       100.0                  0         100.00
+cropped  NEW8split                eps_q1 0.000000                 13            333              13       100.0                  0         100.00
+cropped  NEW8split                eps_q5 0.230779                 13            573             176       100.0                163           7.39
+cropped  NEW8split               eps_q25 0.381774                 13           2861             244       100.0                231           5.33
+cropped  NEW8split               eps_q50 0.529139                 13           5722             258       100.0                245           5.04
+
+DONE -> out/DIAG_detector_census.csv

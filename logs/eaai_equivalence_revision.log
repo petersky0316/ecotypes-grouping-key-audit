@@ -1,0 +1,44 @@
+
+### raw: groups plant=575 rep_within=576 rep_pooled=530
+  plant       seed0 holdout: 114/575 groups, 7292 rows
+  rep_within  seed0 holdout: 114/576 groups, 7295 rows
+  rep_pooled  seed0 holdout: 107/530 groups, 7102 rows
+  raw/LR/plant: mean=0.0742 sd=0.0073
+  raw/LR/rep_within: mean=0.0719 sd=0.0096
+  raw/LR/rep_pooled: mean=0.0770 sd=0.0107
+  -> rep_within vs plant: diff=-0.237 pts CI90[-0.693,+0.220] TOST p=7.53573704939913e-08 equivalent=True
+  -> rep_pooled vs plant: diff=+0.281 pts CI90[-0.210,+0.772] TOST p=5.672859999311491e-07 equivalent=True
+  raw/RF/plant: mean=0.0704 sd=0.0093
+  raw/RF/rep_within: mean=0.0739 sd=0.0105
+  raw/RF/rep_pooled: mean=0.0731 sd=0.0107
+  -> rep_within vs plant: diff=+0.345 pts CI90[-0.185,+0.874] TOST p=2.9676520158414227e-06 equivalent=True
+  -> rep_pooled vs plant: diff=+0.266 pts CI90[-0.269,+0.801] TOST p=1.6350431859539343e-06 equivalent=True
+
+### cropped: groups plant=422 rep_within=483 rep_pooled=445
+  plant       seed0 holdout: 87/422 groups, 4443 rows
+  rep_within  seed0 holdout: 99/483 groups, 4704 rows
+  rep_pooled  seed0 holdout: 92/445 groups, 4834 rows
+  cropped/LR/plant: mean=0.0895 sd=0.0096
+  cropped/LR/rep_within: mean=0.0916 sd=0.0117
+  cropped/LR/rep_pooled: mean=0.0939 sd=0.0102
+  -> rep_within vs plant: diff=+0.208 pts CI90[-0.365,+0.780] TOST p=2.9909601926743135e-06 equivalent=True
+  -> rep_pooled vs plant: diff=+0.447 pts CI90[-0.080,+0.974] TOST p=7.346464767954303e-06 equivalent=True
+  cropped/RF/plant: mean=0.1098 sd=0.0097
+  cropped/RF/rep_within: mean=0.1523 sd=0.0122
+  cropped/RF/rep_pooled: mean=0.1531 sd=0.0114
+  -> rep_within vs plant: diff=+4.249 pts CI90[+3.658,+4.840] TOST p=0.9999999085276894 equivalent=False
+  -> rep_pooled vs plant: diff=+4.332 pts CI90[+3.768,+4.897] TOST p=0.9999999849173214 equivalent=False
+
+=== equivalence summary ===
+  table model               contrast  n_parts  margin_pts  holdout_groups_plant  holdout_groups_other  holdout_rows_plant  holdout_rows_other  mean_plant  mean_other  diff_pts  sd_plant_pts  sd_other_pts  se_pts   df  ci90_lo_pts  ci90_hi_pts      p_lower      p_upper       tost_p  equivalent  degenerate_zero_variance
+    raw    LR rep_within_minus_plant       20         2.0                   114                   114                7292                7295      0.0742      0.0719    -0.237         0.731         0.963   0.270 35.4       -0.693        0.220 7.535737e-08 4.302822e-10 7.535737e-08        True                     False
+    raw    LR rep_pooled_minus_plant       20         2.0                   114                   107                7292                7102      0.0742      0.0770     0.281         0.731         1.072   0.290 33.5       -0.210        0.772 2.050059e-09 5.672860e-07 5.672860e-07        True                     False
+    raw    RF rep_within_minus_plant       20         2.0                   114                   114                7292                7295      0.0704      0.0739     0.345         0.929         1.054   0.314 37.4       -0.185        0.874 3.218617e-09 2.967652e-06 2.967652e-06        True                     False
+    raw    RF rep_pooled_minus_plant       20         2.0                   114                   107                7292                7102      0.0704      0.0731     0.266         0.929         1.073   0.317 37.2       -0.269        0.801 8.836843e-09 1.635043e-06 1.635043e-06        True                     False
+cropped    LR rep_within_minus_plant       20         2.0                    87                    99                4443                4704      0.0895      0.0916     0.208         0.961         1.173   0.339 36.6       -0.365        0.780 6.745156e-08 2.990960e-06 2.990960e-06        True                     False
+cropped    LR rep_pooled_minus_plant       20         2.0                    87                    92                4443                4834      0.0895      0.0939     0.447         0.961         1.015   0.313 37.9       -0.080        0.974 9.807877e-10 7.346465e-06 7.346465e-06        True                     False
+cropped    RF rep_within_minus_plant       20         2.0                    87                    99                4443                4704      0.1098      0.1523     4.249         0.974         1.224   0.350 36.2        3.658        4.840 7.909098e-20 9.999999e-01 9.999999e-01       False                     False
+cropped    RF rep_pooled_minus_plant       20         2.0                    87                    92                4443                4834      0.1098      0.1531     4.332         0.974         1.135   0.334 37.1        3.768        4.897 5.677808e-21 1.000000e+00 1.000000e+00       False                     False
+
+Equivalent cells: 6/8 at +/-2 pts
+DONE -> out/EXP_equivalence.csv

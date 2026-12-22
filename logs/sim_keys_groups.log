@@ -1,0 +1,252 @@
+  d=9 tau=1.0 KNN_memorize  fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 KNN_memorize  fragment q=0.10 keys=464 leak_plants=17 (4.11%) rows=4.33%
+  d=9 tau=1.0 KNN_memorize  fragment q=0.25 keys=528 leak_plants=41 (9.72%) rows=9.83%
+  d=9 tau=1.0 KNN_memorize  fragment q=0.50 keys=633 leak_plants=82 (19.43%) rows=18.99%
+  d=9 tau=1.0 KNN_memorize  fragment q=0.75 keys=738 leak_plants=110 (26.07%) rows=26.03%
+  d=9 tau=1.0 KNN_memorize  fragment q=1.00 keys=844 leak_plants=145 (34.36%) rows=35.04%
+  d=9 tau=1.0 KNN_memorize  merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 KNN_memorize  merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 KNN_memorize  merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 KNN_memorize  merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 KNN_memorize  merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 KNN_memorize  merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 LR_lowcap     fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 LR_lowcap     fragment q=0.10 keys=464 leak_plants=17 (4.11%) rows=4.33%
+  d=9 tau=1.0 LR_lowcap     fragment q=0.25 keys=528 leak_plants=41 (9.72%) rows=9.83%
+  d=9 tau=1.0 LR_lowcap     fragment q=0.50 keys=633 leak_plants=82 (19.43%) rows=18.99%
+  d=9 tau=1.0 LR_lowcap     fragment q=0.75 keys=738 leak_plants=110 (26.07%) rows=26.03%
+  d=9 tau=1.0 LR_lowcap     fragment q=1.00 keys=844 leak_plants=145 (34.36%) rows=35.04%
+  d=9 tau=1.0 LR_lowcap     merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 LR_lowcap     merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 LR_lowcap     merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 LR_lowcap     merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 LR_lowcap     merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 LR_lowcap     merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 RF_highcap    fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 RF_highcap    fragment q=0.10 keys=464 leak_plants=17 (4.11%) rows=4.33%
+  d=9 tau=1.0 RF_highcap    fragment q=0.25 keys=528 leak_plants=41 (9.72%) rows=9.83%
+  d=9 tau=1.0 RF_highcap    fragment q=0.50 keys=633 leak_plants=82 (19.43%) rows=18.99%
+  d=9 tau=1.0 RF_highcap    fragment q=0.75 keys=738 leak_plants=110 (26.07%) rows=26.03%
+  d=9 tau=1.0 RF_highcap    fragment q=1.00 keys=844 leak_plants=145 (34.36%) rows=35.04%
+  d=9 tau=1.0 RF_highcap    merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 RF_highcap    merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 RF_highcap    merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 RF_highcap    merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 RF_highcap    merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=1.0 RF_highcap    merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 KNN_memorize  fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 KNN_memorize  fragment q=0.10 keys=464 leak_plants=17 (4.11%) rows=4.33%
+  d=9 tau=2.0 KNN_memorize  fragment q=0.25 keys=528 leak_plants=41 (9.72%) rows=9.83%
+  d=9 tau=2.0 KNN_memorize  fragment q=0.50 keys=633 leak_plants=82 (19.43%) rows=18.99%
+  d=9 tau=2.0 KNN_memorize  fragment q=0.75 keys=738 leak_plants=110 (26.07%) rows=26.03%
+  d=9 tau=2.0 KNN_memorize  fragment q=1.00 keys=844 leak_plants=145 (34.36%) rows=35.04%
+  d=9 tau=2.0 KNN_memorize  merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 KNN_memorize  merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 KNN_memorize  merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 KNN_memorize  merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 KNN_memorize  merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 KNN_memorize  merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 LR_lowcap     fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 LR_lowcap     fragment q=0.10 keys=464 leak_plants=17 (4.11%) rows=4.33%
+  d=9 tau=2.0 LR_lowcap     fragment q=0.25 keys=528 leak_plants=41 (9.72%) rows=9.83%
+  d=9 tau=2.0 LR_lowcap     fragment q=0.50 keys=633 leak_plants=82 (19.43%) rows=18.99%
+  d=9 tau=2.0 LR_lowcap     fragment q=0.75 keys=738 leak_plants=110 (26.07%) rows=26.03%
+  d=9 tau=2.0 LR_lowcap     fragment q=1.00 keys=844 leak_plants=145 (34.36%) rows=35.04%
+  d=9 tau=2.0 LR_lowcap     merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 LR_lowcap     merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 LR_lowcap     merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 LR_lowcap     merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 LR_lowcap     merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 LR_lowcap     merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 RF_highcap    fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 RF_highcap    fragment q=0.10 keys=464 leak_plants=17 (4.11%) rows=4.33%
+  d=9 tau=2.0 RF_highcap    fragment q=0.25 keys=528 leak_plants=41 (9.72%) rows=9.83%
+  d=9 tau=2.0 RF_highcap    fragment q=0.50 keys=633 leak_plants=82 (19.43%) rows=18.99%
+  d=9 tau=2.0 RF_highcap    fragment q=0.75 keys=738 leak_plants=110 (26.07%) rows=26.03%
+  d=9 tau=2.0 RF_highcap    fragment q=1.00 keys=844 leak_plants=145 (34.36%) rows=35.04%
+  d=9 tau=2.0 RF_highcap    merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 RF_highcap    merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 RF_highcap    merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 RF_highcap    merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 RF_highcap    merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=9 tau=2.0 RF_highcap    merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 KNN_memorize  fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 KNN_memorize  fragment q=0.10 keys=464 leak_plants=17 (4.03%) rows=4.3%
+  d=64 tau=1.0 KNN_memorize  fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.16%
+  d=64 tau=1.0 KNN_memorize  fragment q=0.50 keys=633 leak_plants=78 (18.56%) rows=18.02%
+  d=64 tau=1.0 KNN_memorize  fragment q=0.75 keys=738 leak_plants=107 (25.28%) rows=25.65%
+  d=64 tau=1.0 KNN_memorize  fragment q=1.00 keys=844 leak_plants=145 (34.28%) rows=34.43%
+  d=64 tau=1.0 KNN_memorize  merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 KNN_memorize  merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 KNN_memorize  merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 KNN_memorize  merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 KNN_memorize  merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 KNN_memorize  merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 LR_lowcap     fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 LR_lowcap     fragment q=0.10 keys=464 leak_plants=17 (4.03%) rows=4.3%
+  d=64 tau=1.0 LR_lowcap     fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.16%
+  d=64 tau=1.0 LR_lowcap     fragment q=0.50 keys=633 leak_plants=78 (18.56%) rows=18.02%
+  d=64 tau=1.0 LR_lowcap     fragment q=0.75 keys=738 leak_plants=107 (25.28%) rows=25.65%
+  d=64 tau=1.0 LR_lowcap     fragment q=1.00 keys=844 leak_plants=145 (34.28%) rows=34.43%
+  d=64 tau=1.0 LR_lowcap     merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 LR_lowcap     merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 LR_lowcap     merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 LR_lowcap     merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 LR_lowcap     merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 LR_lowcap     merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 RF_highcap    fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 RF_highcap    fragment q=0.10 keys=464 leak_plants=17 (4.03%) rows=4.3%
+  d=64 tau=1.0 RF_highcap    fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.16%
+  d=64 tau=1.0 RF_highcap    fragment q=0.50 keys=633 leak_plants=78 (18.56%) rows=18.02%
+  d=64 tau=1.0 RF_highcap    fragment q=0.75 keys=738 leak_plants=107 (25.28%) rows=25.65%
+  d=64 tau=1.0 RF_highcap    fragment q=1.00 keys=844 leak_plants=145 (34.28%) rows=34.43%
+  d=64 tau=1.0 RF_highcap    merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 RF_highcap    merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 RF_highcap    merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 RF_highcap    merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 RF_highcap    merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=1.0 RF_highcap    merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 KNN_memorize  fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 KNN_memorize  fragment q=0.10 keys=464 leak_plants=17 (4.03%) rows=4.3%
+  d=64 tau=2.0 KNN_memorize  fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.16%
+  d=64 tau=2.0 KNN_memorize  fragment q=0.50 keys=633 leak_plants=78 (18.56%) rows=18.02%
+  d=64 tau=2.0 KNN_memorize  fragment q=0.75 keys=738 leak_plants=107 (25.28%) rows=25.65%
+  d=64 tau=2.0 KNN_memorize  fragment q=1.00 keys=844 leak_plants=145 (34.28%) rows=34.43%
+  d=64 tau=2.0 KNN_memorize  merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 KNN_memorize  merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 KNN_memorize  merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 KNN_memorize  merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 KNN_memorize  merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 KNN_memorize  merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 LR_lowcap     fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 LR_lowcap     fragment q=0.10 keys=464 leak_plants=17 (4.03%) rows=4.3%
+  d=64 tau=2.0 LR_lowcap     fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.16%
+  d=64 tau=2.0 LR_lowcap     fragment q=0.50 keys=633 leak_plants=78 (18.56%) rows=18.02%
+  d=64 tau=2.0 LR_lowcap     fragment q=0.75 keys=738 leak_plants=107 (25.28%) rows=25.65%
+  d=64 tau=2.0 LR_lowcap     fragment q=1.00 keys=844 leak_plants=145 (34.28%) rows=34.43%
+  d=64 tau=2.0 LR_lowcap     merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 LR_lowcap     merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 LR_lowcap     merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 LR_lowcap     merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 LR_lowcap     merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 LR_lowcap     merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 RF_highcap    fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 RF_highcap    fragment q=0.10 keys=464 leak_plants=17 (4.03%) rows=4.3%
+  d=64 tau=2.0 RF_highcap    fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.16%
+  d=64 tau=2.0 RF_highcap    fragment q=0.50 keys=633 leak_plants=78 (18.56%) rows=18.02%
+  d=64 tau=2.0 RF_highcap    fragment q=0.75 keys=738 leak_plants=107 (25.28%) rows=25.65%
+  d=64 tau=2.0 RF_highcap    fragment q=1.00 keys=844 leak_plants=145 (34.28%) rows=34.43%
+  d=64 tau=2.0 RF_highcap    merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 RF_highcap    merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 RF_highcap    merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 RF_highcap    merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 RF_highcap    merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=64 tau=2.0 RF_highcap    merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 KNN_memorize  fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 KNN_memorize  fragment q=0.10 keys=464 leak_plants=16 (3.87%) rows=3.95%
+  d=256 tau=1.0 KNN_memorize  fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.37%
+  d=256 tau=1.0 KNN_memorize  fragment q=0.50 keys=633 leak_plants=75 (17.85%) rows=17.67%
+  d=256 tau=1.0 KNN_memorize  fragment q=0.75 keys=738 leak_plants=110 (26.15%) rows=26.4%
+  d=256 tau=1.0 KNN_memorize  fragment q=1.00 keys=843 leak_plants=148 (34.99%) rows=34.91%
+  d=256 tau=1.0 KNN_memorize  merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 KNN_memorize  merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 KNN_memorize  merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 KNN_memorize  merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 KNN_memorize  merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 KNN_memorize  merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 RF_highcap    fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 RF_highcap    fragment q=0.10 keys=464 leak_plants=16 (3.87%) rows=3.95%
+  d=256 tau=1.0 RF_highcap    fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.37%
+  d=256 tau=1.0 RF_highcap    fragment q=0.50 keys=633 leak_plants=75 (17.85%) rows=17.67%
+  d=256 tau=1.0 RF_highcap    fragment q=0.75 keys=738 leak_plants=110 (26.15%) rows=26.4%
+  d=256 tau=1.0 RF_highcap    fragment q=1.00 keys=843 leak_plants=148 (34.99%) rows=34.91%
+  d=256 tau=1.0 RF_highcap    merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 RF_highcap    merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 RF_highcap    merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 RF_highcap    merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 RF_highcap    merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=1.0 RF_highcap    merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 KNN_memorize  fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 KNN_memorize  fragment q=0.10 keys=464 leak_plants=16 (3.87%) rows=3.95%
+  d=256 tau=2.0 KNN_memorize  fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.37%
+  d=256 tau=2.0 KNN_memorize  fragment q=0.50 keys=633 leak_plants=75 (17.85%) rows=17.67%
+  d=256 tau=2.0 KNN_memorize  fragment q=0.75 keys=738 leak_plants=110 (26.15%) rows=26.4%
+  d=256 tau=2.0 KNN_memorize  fragment q=1.00 keys=843 leak_plants=148 (34.99%) rows=34.91%
+  d=256 tau=2.0 KNN_memorize  merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 KNN_memorize  merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 KNN_memorize  merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 KNN_memorize  merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 KNN_memorize  merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 KNN_memorize  merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 LR_lowcap     fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 LR_lowcap     fragment q=0.10 keys=464 leak_plants=16 (3.87%) rows=3.95%
+  d=256 tau=2.0 LR_lowcap     fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.37%
+  d=256 tau=2.0 LR_lowcap     fragment q=0.50 keys=633 leak_plants=75 (17.85%) rows=17.67%
+  d=256 tau=2.0 LR_lowcap     fragment q=0.75 keys=738 leak_plants=110 (26.15%) rows=26.4%
+  d=256 tau=2.0 LR_lowcap     fragment q=1.00 keys=843 leak_plants=148 (34.99%) rows=34.91%
+  d=256 tau=2.0 LR_lowcap     merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 LR_lowcap     merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 LR_lowcap     merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 LR_lowcap     merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 LR_lowcap     merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 LR_lowcap     merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 RF_highcap    fragment q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 RF_highcap    fragment q=0.10 keys=464 leak_plants=16 (3.87%) rows=3.95%
+  d=256 tau=2.0 RF_highcap    fragment q=0.25 keys=528 leak_plants=39 (9.16%) rows=9.37%
+  d=256 tau=2.0 RF_highcap    fragment q=0.50 keys=633 leak_plants=75 (17.85%) rows=17.67%
+  d=256 tau=2.0 RF_highcap    fragment q=0.75 keys=738 leak_plants=110 (26.15%) rows=26.4%
+  d=256 tau=2.0 RF_highcap    fragment q=1.00 keys=843 leak_plants=148 (34.99%) rows=34.91%
+  d=256 tau=2.0 RF_highcap    merge    q=0.00 keys=422 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 RF_highcap    merge    q=0.10 keys=401 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 RF_highcap    merge    q=0.25 keys=369 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 RF_highcap    merge    q=0.50 keys=316 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 RF_highcap    merge    q=0.75 keys=264 leak_plants=0 (0.0%) rows=0.0%
+  d=256 tau=2.0 RF_highcap    merge    q=1.00 keys=211 leak_plants=0 (0.0%) rows=0.0%
+
+=== structure at full corruption (q=1.0) ===
+  d  tau_over_sigma        model     mode  key_error_rate  plants  n_keys  keys_minus_plants  leaking_plants  leaking_plant_pct  rows_on_leaking_plants  leaking_row_pct
+  9             1.0 KNN_memorize fragment             1.0     422     844                422             145              34.36                    2443            35.04
+  9             1.0 KNN_memorize    merge             1.0     422     211               -211               0               0.00                       0             0.00
+ 64             1.0 KNN_memorize fragment             1.0     422     844                422             145              34.28                    2383            34.43
+ 64             1.0 KNN_memorize    merge             1.0     422     211               -211               0               0.00                       0             0.00
+256             1.0 KNN_memorize fragment             1.0     422     843                421             148              34.99                    2434            34.91
+256             1.0 KNN_memorize    merge             1.0     422     211               -211               0               0.00                       0             0.00
+
+=== metric delta vs unit count (q=1.0) ===
+    mode   d  tau_over_sigma        model  n_keys  leaking_plant_pct  delta_vs_clean_points
+fragment   9             1.0 KNN_memorize     844              34.36                  16.49
+   merge   9             1.0 KNN_memorize     211               0.00                   0.63
+fragment   9             1.0    LR_lowcap     844              34.36                   4.61
+   merge   9             1.0    LR_lowcap     211               0.00                  -0.01
+fragment   9             1.0   RF_highcap     844              34.36                  10.86
+   merge   9             1.0   RF_highcap     211               0.00                  -0.16
+fragment   9             2.0 KNN_memorize     844              34.36                  44.62
+   merge   9             2.0 KNN_memorize     211               0.00                   0.93
+fragment   9             2.0    LR_lowcap     844              34.36                   6.72
+   merge   9             2.0    LR_lowcap     211               0.00                   0.24
+fragment   9             2.0   RF_highcap     844              34.36                  35.10
+   merge   9             2.0   RF_highcap     211               0.00                  -0.86
+fragment  64             1.0 KNN_memorize     844              34.28                  48.58
+   merge  64             1.0 KNN_memorize     211               0.00                  -0.76
+fragment  64             1.0    LR_lowcap     844              34.28                  24.00
+   merge  64             1.0    LR_lowcap     211               0.00                  -0.19
+fragment  64             1.0   RF_highcap     844              34.28                  33.02
+   merge  64             1.0   RF_highcap     211               0.00                  -0.49
+fragment  64             2.0 KNN_memorize     844              34.28                  55.39
+   merge  64             2.0 KNN_memorize     211               0.00                  -0.77
+fragment  64             2.0    LR_lowcap     844              34.28                  44.66
+   merge  64             2.0    LR_lowcap     211               0.00                  -0.01
+fragment  64             2.0   RF_highcap     844              34.28                  49.98
+   merge  64             2.0   RF_highcap     211               0.00                  -1.63
+fragment 256             1.0 KNN_memorize     843              34.99                  52.49
+   merge 256             1.0 KNN_memorize     211               0.00                   0.82
+fragment 256             1.0   RF_highcap     843              34.99                  43.70
+   merge 256             1.0   RF_highcap     211               0.00                   0.92
+fragment 256             2.0 KNN_memorize     843              34.99                  58.82
+   merge 256             2.0 KNN_memorize     211               0.00                   0.30
+fragment 256             2.0    LR_lowcap     843              34.99                  58.37
+   merge 256             2.0    LR_lowcap     211               0.00                   0.85
+fragment 256             2.0   RF_highcap     843              34.99                  66.47
+   merge 256             2.0   RF_highcap     211               0.00                   0.36
+
+DONE -> out/SIM_keyintegrity_groups.csv

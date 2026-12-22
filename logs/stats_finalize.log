@@ -1,0 +1,48 @@
+[1 cells] cropped/LR: measured +1.43+/-1.60, tol 1.60; d256_tau2.0=+9.39 d64_tau1.0=+3.85 d64_tau2.0=+8.11 d9_tau1.0=-0.27 d9_tau2.0=-0.19 -> 0/5 cells inside tolerance
+[1 cells] cropped/RF: measured +2.06+/-1.66, tol 1.66; d256_tau1.0=+7.72 d256_tau2.0=+10.45 d64_tau1.0=+4.94 d64_tau2.0=+8.28 d9_tau1.0=+0.24 d9_tau2.0=+3.63* -> 1/6 cells inside tolerance
+[1 cells] raw/LR: measured -0.53+/-1.42, tol 1.42; d256_tau2.0=+0.11* d64_tau1.0=+0.05* d64_tau2.0=+0.10* d9_tau1.0=-0.01* d9_tau2.0=-0.01* -> 5/5 cells inside tolerance
+[1 cells] raw/RF: measured +0.05+/-1.16, tol 1.16; d256_tau1.0=+0.10* d256_tau2.0=+0.12* d64_tau1.0=+0.06* d64_tau2.0=+0.10* d9_tau1.0=-0.01* d9_tau2.0=+0.03* -> 6/6 cells inside tolerance
+
+=== [1] simulation calibrated against the measured tables (d_real=9) ===
+  table model  fragmented_plant_frac  measured_pooled_minus_within_pts  measured_sd_pts  pred_matched_d9_pts  pred_min_pts  pred_max_pts  pred_cells  cells_within_sd  calibrated
+    raw    RF                 0.0017                              0.05             1.16                -0.01         -0.01          0.12           6                6        True
+    raw    LR                 0.0017                             -0.53             1.42                -0.01         -0.01          0.11           5                5        True
+    raw   HGB                 0.0017                             -0.21             1.53                  NaN           NaN           NaN           0                0       False
+cropped    RF                 0.1445                              2.06             1.66                 0.24          0.24         10.45           6                1        True
+cropped    LR                 0.1445                              1.43             1.60                -0.27         -0.27          9.39           5                0       False
+cropped   HGB                 0.1445                              1.42             1.35                  NaN           NaN           NaN           0                0       False
+
+=== [2] precision curve and where the real tables sit ===
+          model  scheme  power_law_exponent      A  plants_for_pm2pts  plants_for_pm2pts_in_sampled_range  observed_width_at_max_k  max_k_sampled  iid_understates_cluster_x   table            scheme_label  units_in_test_partition unit_kind  plants_in_test_partition  measured_ci_width  plants_for_pm2pts_from_curve curve_range_pts  shortfall_factor  iid_curve_understates_cluster_x
+   KNN_memorize cluster              -0.350 0.3332                430                                True                   0.0362          500.0                        NaN     NaN                     NaN                      NaN       NaN                       NaN                NaN                           NaN             NaN               NaN                              NaN
+   KNN_memorize     iid              -0.486 0.4001                114                                True                   0.0195          500.0                        3.8     NaN                     NaN                      NaN       NaN                       NaN                NaN                           NaN             NaN               NaN                              NaN
+      LR_lowcap cluster              -0.342 0.3771                708                               False                   0.0430          500.0                        NaN     NaN                     NaN                      NaN       NaN                       NaN                NaN                           NaN             NaN               NaN                              NaN
+      LR_lowcap     iid              -0.463 0.3471                106                                True                   0.0192          500.0                        6.7     NaN                     NaN                      NaN       NaN                       NaN                NaN                           NaN             NaN               NaN                              NaN
+     RF_highcap cluster              -0.338 0.3310                518                               False                   0.0386          500.0                        NaN     NaN                     NaN                      NaN       NaN                       NaN                NaN                           NaN             NaN               NaN                              NaN
+     RF_highcap     iid              -0.466 0.3438                101                                True                   0.0187          500.0                        5.1     NaN                     NaN                      NaN       NaN                       NaN                NaN                           NaN             NaN               NaN                              NaN
+max over models     iid                 NaN    NaN                114                               False                      NaN            NaN                        NaN     raw     iid_image_bootstrap                   6539.0    frames                     114.0             0.0138                         114.0 [101, 106, 114]               NaN                              NaN
+max over models cluster                 NaN    NaN                708                               False                      NaN            NaN                        NaN     raw plant_cluster_bootstrap                    114.0    plants                     114.0             0.0242                         708.0 [430, 518, 708]               6.2                              NaN
+max over models     iid                 NaN    NaN                114                               False                      NaN            NaN                        NaN cropped     iid_image_bootstrap                   4547.0    frames                      87.0             0.0164                         114.0 [101, 106, 114]               NaN                              6.2
+max over models cluster                 NaN    NaN                708                               False                      NaN            NaN                        NaN cropped plant_cluster_bootstrap                     87.0    plants                      87.0             0.0343                         708.0 [430, 518, 708]               8.1                              NaN
+[3] paired plantwise sign counts are descriptive: macro-F1 does not decompose additively over plants, so no macro-F1 sign-test family is reported
+[3] legacy removal controls are descriptive only: final plant counts are unmatched
+
+=== [3] Holm-adjusted p by family ===
+
+-- equivalence_TOST: 6/8 survive
+          family                              test   p_adj_holm  survives_holm_005
+equivalence_TOST     raw/LR/rep_within_minus_plant 6.028590e-07               True
+equivalence_TOST     raw/LR/rep_pooled_minus_plant 3.971002e-06               True
+equivalence_TOST     raw/RF/rep_pooled_minus_plant 9.810259e-06               True
+equivalence_TOST     raw/RF/rep_within_minus_plant 1.483826e-05               True
+equivalence_TOST cropped/LR/rep_within_minus_plant 1.483826e-05               True
+equivalence_TOST cropped/LR/rep_pooled_minus_plant 2.203939e-05               True
+equivalence_TOST cropped/RF/rep_within_minus_plant 1.000000e+00              False
+equivalence_TOST cropped/RF/rep_pooled_minus_plant 1.000000e+00              False
+
+-- identity_drop_vs_class_size_matched_random: 1/2 survive
+                                    family                              test  p_adj_holm  survives_holm_005
+identity_drop_vs_class_size_matched_random cropped/RF/class_and_size_matched    0.009950               True
+identity_drop_vs_class_size_matched_random cropped/LR/class_and_size_matched    0.457711              False
+
+DONE

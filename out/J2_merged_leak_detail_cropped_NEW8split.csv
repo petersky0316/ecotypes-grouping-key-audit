@@ -1,0 +1,14 @@
+table,split,plant_id,parts,class,dataset_first,replicate_first,part,pot,camera
+cropped,NEW8split,1000078|TA03|B1,test|train,Is-1,accessions_dataset1,rep_01,test,B1,1000078
+cropped,NEW8split,1000089|TA03|D2,train|valid,Cvi-0,accessions_dataset1,rep_01,valid,D2,1000089
+cropped,NEW8split,1000092|TA03|D5,test|train,Kz-9,accessions_dataset1,rep_01,test,D5,1000092
+cropped,NEW8split,1000096|TA04|A4,test|train,Zdr-1,accessions_dataset1,rep_02,test,A4,1000096
+cropped,NEW8split,1000133|TA06|A1,test|train,Ler-1,accessions_dataset1,rep_03,test,A1,1000133
+cropped,NEW8split,1000136|TA06|A4,train|valid,Uk-1,accessions_dataset1,rep_03,valid,A4,1000136
+cropped,NEW8split,1000211|TB03|D4,test|train,Col-0,accessions_dataset1,rep_04,test,D4,1000211
+cropped,NEW8split,1000275|TD03|A3,train|valid,Cvi-0,accessions_dataset1,rep_06,valid,A3,1000275
+cropped,NEW8split,1000281|TD03|B4,test|train,Kz-9,accessions_dataset1,rep_06,test,B4,1000281
+cropped,NEW8split,1000350|TC03|D3,train|valid,Zdr-1,accessions_dataset1,rep_08,valid,D3,1000350
+cropped,NEW8split,1000364|TC04|C2,test|train,Kz-9,accessions_dataset1,rep_08,test,C2,1000364
+cropped,NEW8split,1000433|TD04|A1,test|train,Cvi-0,accessions_dataset1,rep_10,test,A1,1000433
+cropped,NEW8split,1000436|TD04|A4,test|train,Kz-9,accessions_dataset1,rep_10,test,A4,1000436

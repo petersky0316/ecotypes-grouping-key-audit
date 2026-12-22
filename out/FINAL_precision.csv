@@ -1,0 +1,11 @@
+model,scheme,power_law_exponent,A,plants_for_pm2pts,plants_for_pm2pts_in_sampled_range,observed_width_at_max_k,max_k_sampled,iid_understates_cluster_x,table,scheme_label,units_in_test_partition,unit_kind,plants_in_test_partition,measured_ci_width,plants_for_pm2pts_from_curve,curve_range_pts,shortfall_factor,iid_curve_understates_cluster_x
+KNN_memorize,cluster,-0.35,0.3332,430,True,0.0362,500.0,,,,,,,,,,,
+KNN_memorize,iid,-0.486,0.4001,114,True,0.0195,500.0,3.8,,,,,,,,,,
+LR_lowcap,cluster,-0.342,0.3771,708,False,0.043,500.0,,,,,,,,,,,
+LR_lowcap,iid,-0.463,0.3471,106,True,0.0192,500.0,6.7,,,,,,,,,,
+RF_highcap,cluster,-0.338,0.331,518,False,0.0386,500.0,,,,,,,,,,,
+RF_highcap,iid,-0.466,0.3438,101,True,0.0187,500.0,5.1,,,,,,,,,,
+max over models,iid,,,114,False,,,,raw,iid_image_bootstrap,6539.0,frames,114.0,0.0138,114.0,"[101, 106, 114]",,
+max over models,cluster,,,708,False,,,,raw,plant_cluster_bootstrap,114.0,plants,114.0,0.0242,708.0,"[430, 518, 708]",6.2,
+max over models,iid,,,114,False,,,,cropped,iid_image_bootstrap,4547.0,frames,87.0,0.0164,114.0,"[101, 106, 114]",,6.2
+max over models,cluster,,,708,False,,,,cropped,plant_cluster_bootstrap,87.0,plants,87.0,0.0343,708.0,"[430, 518, 708]",8.1,

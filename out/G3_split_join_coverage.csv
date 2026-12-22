@@ -1,0 +1,5 @@
+table,split,rows,rows_joinable,join_pct
+raw,NEW25split.json,35021,12128,34.6
+raw,NEW8split.json,35021,19447,55.5
+cropped,NEW25split.json,22542,10153,45.0
+cropped,NEW8split.json,22542,16438,72.9

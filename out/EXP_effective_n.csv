@@ -1,0 +1,3 @@
+exp,table,grouping,n_groups,model,macro_f1,sd_f1,balanced_acc,acc,seed,leak_frac,n_leaked_plants,n_train_rows,scheme,n_units,point,ci_lo,ci_hi,ci_width,sd,train_set,test_set,drifted_plants_removed,n_train,n_test,n_train_plants,n_test_plants,shared_classes,images,plants,images_per_plant_mean,images_per_plant_max,plants_with_single_class,design_effect
+effective_n,raw,,,,,,,,,,,,,,,,,,,,,,,,,,,35021.0,575.0,60.91,178.0,575.0,60.91
+effective_n,cropped,,,,,,,,,,,,,,,,,,,,,,,,,,,22542.0,422.0,53.42,160.0,422.0,53.42

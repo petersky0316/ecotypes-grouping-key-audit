@@ -1,0 +1,3 @@
+class-size RF: all=0.8456 identity=0.2534 random median=0.6727 central95=[0.47191169 0.91323709] tail=0/200 p=0.00498; all controls have 141 train plants, 11 test plants and 6 classes
+class-size LR: all=0.2929 identity=0.2593 random median=0.2634 central95=[0.16987075 0.36715755] tail=91/200 p=0.45771; all controls have 141 train plants, 11 test plants and 6 classes
+DONE -> out/EXP_drift_class_size_control.csv

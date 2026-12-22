@@ -1,0 +1,7 @@
+table,model,fragmented_plant_frac,measured_pooled_minus_within_pts,measured_sd_pts,pred_matched_d9_pts,pred_min_pts,pred_max_pts,pred_cells,cells_within_sd,calibrated
+raw,RF,0.0017,0.05,1.16,-0.01,-0.01,0.12,6,6,True
+raw,LR,0.0017,-0.53,1.42,-0.01,-0.01,0.11,5,5,True
+raw,HGB,0.0017,-0.21,1.53,,,,0,0,False
+cropped,RF,0.1445,2.06,1.66,0.24,0.24,10.45,6,1,True
+cropped,LR,0.1445,1.43,1.6,-0.27,-0.27,9.39,5,0,False
+cropped,HGB,0.1445,1.42,1.35,,,,0,0,False
